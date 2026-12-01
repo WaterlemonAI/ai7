@@ -10,7 +10,7 @@ const columns = [
       { label: 'Vision', href: '/vision' },
       { label: 'Enterprise AI', href: '/enterprise-ai' },
       { label: 'Technology', href: '/technology' },
-      { label: 'AI7', href: '/ai7lab' },
+      { label: 'AI7', href: '/ai7' },
       { label: 'Contact', href: '/contact' },
     ],
   },
@@ -39,7 +39,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-5 sm:px-6 py-12 sm:py-16">
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 sm:gap-12 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div className="sm:col-span-2 md:col-span-1">
-            <Link href="/" className="flex items-center" aria-label="ai7global home">
+            <Link href="/" className="flex items-center" aria-label="AI7 home">
               <AnimatedLogo onDark />
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#dce7f5]">
@@ -68,9 +68,9 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-8 text-sm text-[#dce7f5] sm:flex-row sm:items-center">
           <div>
-            <p>© {formatBrand(new Date().getFullYear())} ai7global. All rights reserved.</p>
+            <p>© {formatBrand(new Date().getFullYear())} AI7. All rights reserved.</p>
             <p className="mt-2 text-xs text-[#dce7f5]">
-              AI7 Technologies DWC-LLC · Dubai, UAE
+              AI7 Technologies DWC-LLC, Dubai, UAE
             </p>
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-3">

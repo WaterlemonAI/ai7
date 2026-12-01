@@ -32,12 +32,12 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'ai7global — Products and partnerships for trust',
-    template: '%s | ai7global',
+    default: 'AI7 — Products and partnerships for trust',
+    template: '%s | AI7',
   },
   description: defaultDescription,
   keywords: [
-    'ai7global',
+    'AI7',
     'AI research lab',
     'enterprise AI',
     'agentic AI products',
@@ -49,8 +49,8 @@ export const metadata: Metadata = {
     'rolefield.ai',
   ],
   generator: 'Next.js',
-  applicationName: 'ai7global',
-  creator: 'ai7global',
+  applicationName: 'AI7',
+  creator: 'AI7',
   publisher: 'AI7',
   category: 'technology',
   referrer: 'origin-when-cross-origin',
@@ -58,10 +58,10 @@ export const metadata: Metadata = {
     ? { index: false, follow: false, nocache: true }
     : { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
   openGraph: {
-    title: 'ai7global — Products and partnerships for trust',
+    title: 'AI7 — Products and partnerships for trust',
     description: defaultDescription,
     url: siteUrl,
-    siteName: 'ai7global',
+    siteName: 'AI7',
     locale: 'en_AE',
     type: 'website',
   },
@@ -102,7 +102,7 @@ export default function RootLayout({
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
     contactPoint: { '@type': 'ContactPoint', email: 'contact@ai7global.com', contactType: 'business inquiries', areaServed: 'AE', availableLanguage: ['English', 'Arabic'] },
   }
-  const website = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${siteUrl}/#website`, url: siteUrl, name: 'ai7global', description: defaultDescription, publisher: { '@id': `${siteUrl}/#organization` }, inLanguage: 'en' }
+  const website = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${siteUrl}/#website`, url: siteUrl, name: 'AI7', description: defaultDescription, publisher: { '@id': `${siteUrl}/#organization` }, inLanguage: 'en' }
 
   return (
     <html

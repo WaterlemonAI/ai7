@@ -13,17 +13,17 @@ import {
 } from 'lucide-react'
 import './preview.css'
 
-const contactHref = 'mailto:contact@ai7global.com?subject=ai7global%20enquiry'
-const partnershipHref = 'mailto:contact@ai7global.com?subject=ai7global%20trust%20solution%20partnership'
+const contactHref = 'mailto:contact@ai7global.com?subject=AI7%20enquiry'
+const partnershipHref = 'mailto:contact@ai7global.com?subject=AI7%20trust%20solution%20partnership'
 
-export default function Ai7GlobalPreview() {
+export default function AI7Home() {
   return (
-    <div id="ai7global-preview" className="ag">
+    <div id="ai7-preview" className="ag">
       <a className="ag-skip" href="#main">Skip to content</a>
 
       <header className="ag-header">
         <div className="ag-container ag-header-inner">
-          <a className="ag-brand" href="#top" aria-label="ai7global home">
+          <a className="ag-brand" href="#top" aria-label="AI7 home">
             <AnimatedLogo priority />
           </a>
           <nav className="ag-desktop-nav" aria-label="Main navigation">
@@ -58,7 +58,7 @@ export default function Ai7GlobalPreview() {
                 <a className="ag-button ag-button-secondary" href="#partnerships">Work with us <ArrowUpRight size={16} aria-hidden="true" /></a>
               </div>
             </div>
-            <div className="ag-hero-panel" aria-label="ai7global product portfolio">
+            <div className="ag-hero-panel" aria-label="AI7 product portfolio">
               <div className="ag-hero-panel-top"><span>THE PORTFOLIO</span><span>01 / 02</span></div>
               <a className="ag-hero-product" href="#kycprobe">
                 <div className="ag-hero-product-line"><span className="ag-product-kind">API PLATFORM</span><ArrowUpRight size={17} aria-hidden="true" /></div>
@@ -121,7 +121,7 @@ export default function Ai7GlobalPreview() {
               <h2 id="partnerships-title">Your solution already has a place in the market. We help it do more.</h2>
             </div>
             <div className="ag-partnership-copy">
-              <p>ai7global works directly with trust solution providers to enhance their existing products. We connect verification APIs, regional document checks and reviewable evidence to the workflows their customers already use.</p>
+              <p>AI7 works directly with trust solution providers to enhance their existing products. We connect verification APIs, regional document checks and reviewable evidence to the workflows their customers already use.</p>
               <div className="ag-partner-list">
                 <span><b>01</b> Extend an existing trust product</span>
                 <span><b>02</b> Add checks that fit the use case</span>
@@ -175,17 +175,17 @@ export default function Ai7GlobalPreview() {
         <section className="ag-final" aria-labelledby="final-title">
           <div className="ag-container ag-final-inner">
             <div><p className="ag-eyebrow ag-eyebrow-light">LET’S TALK</p><h2 id="final-title">Building a trust product or buying one?</h2><p>Tell us what you need to verify, govern or connect. We’ll route the conversation to the right product or team.</p></div>
-            <a className="ag-button ag-button-light" href={contactHref}>Contact ai7global <ArrowUpRight size={18} aria-hidden="true" /></a>
+            <a className="ag-button ag-button-light" href={contactHref}>Contact AI7 <ArrowUpRight size={18} aria-hidden="true" /></a>
           </div>
         </section>
       </div>
 
       <footer className="ag-footer">
         <div className="ag-container ag-footer-main">
-          <div><a className="ag-brand" href="#top" aria-label="ai7global home"><AnimatedLogo onDark /></a><p>Products and partnerships for trust.</p></div>
-          <nav aria-label="Footer navigation"><a href="/products">All platforms</a><a href="/partners">Partnerships</a><a href="/enterprise-ai">Enterprise</a><a href="/technology">Technology</a><a href="/insights">Insights</a><a href="/vision">Company</a><a href="/ai7lab">AI7</a><a href={contactHref}>Contact</a></nav>
+          <div><a className="ag-brand" href="#top" aria-label="AI7 home"><AnimatedLogo onDark /></a><p>Products and partnerships for trust.</p></div>
+          <nav aria-label="Footer navigation"><a href="/products">All platforms</a><a href="/partners">Partnerships</a><a href="/enterprise-ai">Enterprise</a><a href="/technology">Technology</a><a href="/insights">Insights</a><a href="/vision">Company</a><a href="/ai7">AI7</a><a href={contactHref}>Contact</a></nav>
         </div>
-        <div className="ag-container ag-footer-bottom"><span>© {new Date().getFullYear()} ai7global</span><span>Built by AI7 · Dubai</span><a href="mailto:contact@ai7global.com">contact@ai7global.com</a></div>
+        <div className="ag-container ag-footer-bottom"><span>© {new Date().getFullYear()} AI7</span><span>AI7 Technologies DWC-LLC, Dubai, UAE</span><a href="mailto:contact@ai7global.com">contact@ai7global.com</a></div>
       </footer>
     </div>
   )

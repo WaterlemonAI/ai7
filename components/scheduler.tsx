@@ -5,7 +5,7 @@ import type { FormEvent, ReactNode } from 'react'
 import { CalendarDays, Clock3, Globe2, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
-const schedulerEvent = 'ai7lab:open-scheduler'
+const schedulerEvent = 'ai7:open-scheduler'
 const times = Array.from({ length: 16 }, (_, index) => {
   const minutes = 9 * 60 + index * 30
   const hour = String(Math.floor(minutes / 60)).padStart(2, '0')

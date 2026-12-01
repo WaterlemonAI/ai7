@@ -1,6 +1,6 @@
-body:has(#ai7global-preview) > header,
-body:has(#ai7global-preview) > footer,
-body:has(#ai7global-preview) > .newsletter-overlay { display: none !important; }
+body:has(#ai7-preview) > header,
+body:has(#ai7-preview) > footer,
+body:has(#ai7-preview) > .newsletter-overlay { display: none !important; }
 
 .ag {
   --ag-navy: #294f8f;

@@ -4,7 +4,7 @@ import { FormEvent, useEffect, useRef, useState } from 'react'
 import { X } from 'lucide-react'
 import { usePathname } from 'next/navigation'
 
-const sessionKey = 'ai7lab-newsletter-shown-v1'
+const sessionKey = 'ai7-newsletter-shown-v1'
 const topics = ['AI News', 'Product Insights', 'Releases']
 
 function wasShownThisSession() {
@@ -37,10 +37,10 @@ export function NewsletterPopup() {
       markShownThisSession()
       setOpen(false)
     }
-    window.addEventListener('ai7lab:open-scheduler', deferToScheduler)
+    window.addEventListener('ai7:open-scheduler', deferToScheduler)
     return () => {
       window.clearTimeout(timer)
-      window.removeEventListener('ai7lab:open-scheduler', deferToScheduler)
+      window.removeEventListener('ai7:open-scheduler', deferToScheduler)
     }
   }, [pathname])
 

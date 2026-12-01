@@ -2,8 +2,8 @@ import type { MetadataRoute } from 'next'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'ai7global',
-    short_name: 'ai7global',
+    name: 'AI7',
+    short_name: 'AI7',
     description: 'AI-led compliance and fintech solutions built in Dubai.',
     start_url: '/',
     display: 'standalone',

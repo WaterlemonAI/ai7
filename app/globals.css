@@ -385,7 +385,7 @@
   .production-evidence__sequence em { margin-top: 2px; font-size: 4px; }
 }
 
-/* Shared ai7global treatment for retained pages and articles. */
+/* Shared AI7 treatment for retained pages and articles. */
 .site-page-header { background: radial-gradient(ellipse at 50% 22%, #f5f9fd 0%, #fff 62%); }
 .site-page-hero { background: radial-gradient(ellipse at 50% 18%, #f5f9fd 0%, #fff 65%); }
 .rehaul-page h1 em.text-primary { color: #7dbce9; background: linear-gradient(90deg,#469bd7,#86c6ed); background-clip: text; -webkit-text-fill-color: transparent; font-style: normal; }

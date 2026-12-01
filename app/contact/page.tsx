@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { Mail, MapPin, Building2 } from "lucide-react"
+import { Mail, Building2 } from "lucide-react"
 import { PageHeader } from "@/components/page-header"
 import { Reveal } from "@/components/reveal"
 import { ContactForm } from "@/components/contact-form"
@@ -13,9 +13,8 @@ export const metadata: Metadata = pageMetadata({
 })
 
 const details = [
-  { icon: MapPin, label: "Headquarters", value: "Dubai, United Arab Emirates" },
+  { icon: Building2, label: "Registered company", value: "AI7 Technologies DWC-LLC, Dubai, UAE" },
   { icon: Mail, label: "Email", value: "contact@ai7global.com", href: "mailto:contact@ai7global.com" },
-  { icon: Building2, label: "For", value: "Product teams, enterprises & delivery partners" },
 ]
 
 export default async function ContactPage({ searchParams }: { searchParams: Promise<{ interest?: string }> }) {

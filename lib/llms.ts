@@ -97,7 +97,7 @@ export function buildLlmsFullTxt() {
 
 - Legal name: AI7 Technologies DWC-LLC
 - Brand: AI7
-- Headquarters: DIFC, Dubai, United Arab Emirates
+- Headquarters: Dubai, UAE
 - Website: ${siteUrl}
 - Email: contact@ai7global.com
 - LinkedIn: https://www.linkedin.com/company/ai7lab/
