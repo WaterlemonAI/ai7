@@ -40,7 +40,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 sm:gap-12 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div className="sm:col-span-2 md:col-span-1">
             <Link href="/" className="flex items-center" aria-label="ai7global home">
-              <AnimatedLogo />
+              <AnimatedLogo onDark />
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#dce7f5]">
               Products and partnerships for trust, built in Dubai.

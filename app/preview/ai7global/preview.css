@@ -24,7 +24,6 @@ body:has(#ai7global-preview) > .newsletter-overlay { display: none !important; }
 .ag-header { position: sticky; top: 0; z-index: 30; height: 76px; background: rgba(255,255,255,.96); border-bottom: 1px solid #ededeb; backdrop-filter: blur(18px); }
 .ag-header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .ag-brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ag-navy); font-size: 20px; font-weight: 700; letter-spacing: -.045em; white-space: nowrap; }
-.ag-brand .ai7-animated-logo { width: 158px; height: 38px; }
 .ag-desktop-nav { display: flex; align-items: center; gap: 34px; margin-left: auto; margin-right: auto; }
 .ag-desktop-nav a, .ag-footer nav a { color: #333; font-size: 13px; font-weight: 500; transition: color .2s; }
 .ag-desktop-nav a:hover, .ag-footer nav a:hover { color: var(--ag-blue); }
@@ -179,7 +178,6 @@ body:has(#ai7global-preview) > .newsletter-overlay { display: none !important; }
 @media (max-width: 560px) {
   .ag-container { width: min(100% - 36px, 1192px); }
   .ag-brand { font-size: 18px; }
-  .ag-brand-mark { width: 32px; height: 32px; }
   .ag-header-cta { display: none; }
   .ag-mobile-menu { margin-left: auto; }
   .ag-hero-grid { padding-block: 68px 26px; }

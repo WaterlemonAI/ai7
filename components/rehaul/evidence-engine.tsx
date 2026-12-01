@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { AnimatedLogo } from '@/components/animated-logo'
 
 export function EvidenceEngine() {
   return (
@@ -17,7 +18,7 @@ export function EvidenceEngine() {
 
       <div className="production-evidence__engine" aria-hidden="true">
         <i /><i />
-        <Image src="/ai7global-icon.svg" alt="" width={64} height={64} priority />
+        <AnimatedLogo compact />
       </div>
       <div className="production-evidence__flow" aria-hidden="true"><i /></div>
 
