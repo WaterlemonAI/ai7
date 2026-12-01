@@ -59,7 +59,8 @@ export async function POST(request: Request) {
       throw error
     }
     return NextResponse.json({ ok: true, bookingId })
-  } catch {
+  } catch (error) {
+    console.error('Meeting booking failed:', error instanceof Error ? `${error.name}: ${error.message}` : 'Unknown error')
     return NextResponse.json({ error: 'The meeting could not be booked. Please try again or email contact@ai7global.com.' }, { status: 500 })
   }
 }
