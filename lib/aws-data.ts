@@ -17,7 +17,7 @@ type BookingRecord = {
   endsAt: string
 }
 
-const region = process.env.AWS_REGION || process.env.AWS_DEFAULT_REGION || 'me-central-1'
+const region = process.env.AWS_DYNAMODB_REGION || process.env.AWS_REGION || process.env.AWS_DEFAULT_REGION || 'me-central-1'
 const baseClient = new DynamoDBClient({ region, maxAttempts: 3 })
 const documentClient = DynamoDBDocumentClient.from(baseClient, {
   marshallOptions: { removeUndefinedValues: true, convertEmptyValues: false },

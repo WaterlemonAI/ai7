@@ -19,3 +19,4 @@ node_modules
 # Local design and inspection artifacts
 *.inspect.ndjson
 AI7Lab_Corporate_Partnership_Deck.pptx
+/.amplify/

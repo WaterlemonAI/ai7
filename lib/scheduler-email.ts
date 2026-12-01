@@ -23,7 +23,7 @@ type MailSettings = {
 
 type MailTransport = { sendMail(options: SendMailOptions): Promise<unknown> }
 
-const siteUrl = 'https://www.ai7lab.net'
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ai7lab.net').replace(/\/$/, '')
 const logoUrl = `${siteUrl}/ai7global-icon.png`
 
 const focusCopy: Record<string, string> = {

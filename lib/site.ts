@@ -1,6 +1,6 @@
 import { taedUrl, vendorEyeUrl } from './external-resources'
 
-export const siteUrl = 'https://www.ai7lab.net'
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ai7lab.net').replace(/\/$/, '')
 export const linkedInUrl = 'https://www.linkedin.com/company/ai7lab/'
 
 export const nav = [
