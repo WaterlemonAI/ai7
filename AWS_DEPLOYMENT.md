@@ -3,7 +3,7 @@
 ## Target
 
 - Account: `271858454098`; deployment identity: `vendoreye-migration-operator` (`vendoreye-iam` CLI profile), assuming the existing `seer-infra-admin` role through the `vendoreye-deploy` profile.
-- Hosting: AWS Amplify server rendering in Mumbai (`ap-south-1`). The checked-in `amplify.jsonc` builds Next.js 16 with the Amplify adapter.
+- Hosting: AWS Amplify server rendering in Mumbai (`ap-south-1`). Production: `https://ai7.amplify.app`. Preview: `https://preview-2zbe--ai7.amplify.app`. The checked-in `amplify.jsonc` builds Next.js 16 with the Amplify adapter.
 - Data: two on-demand DynamoDB tables in Mumbai, provisioned by `infra/aws-data.yaml`. The site and its data use one AWS region.
 - Email: retain the scheduler's existing SMTP provider. Store its credentials as Amplify secrets.
 
@@ -15,9 +15,11 @@ CloudFormation stack `ai7-website-data-india` in `ap-south-1` creates:
 
 - Subscribers: `ai7-website-data-india-SubscribersTable-1K01BX6LD9YVL`
 - Scheduled calls: `ai7-website-data-india-ScheduledCallsTable-NY7OQ8XP9876`
-- Runtime policy: `arn:aws:iam::271858454098:policy/ai7-website-data-india-WebsiteDataAccessPolicy-Vxr9xSgX9yPj`
+- Runtime policy: `arn:aws:iam::271858454098:policy/ai7-website-data-india-WebsiteDataAccessPolicy-SjxAFC34R0Zq`
 
 The former UAE subscriber and booking tables were scanned before deployment and both contained zero records. They remain in place but are no longer connected to this site.
+
+Production and preview each served the homepage, core pages, preserved article routes, robots.txt and sitemap.xml. A newsletter signup wrote to DynamoDB in both environments; the synthetic records were removed after verification. Scheduler invalid-input validation returned HTTP 400. No invitation email was sent during testing.
 
 ## Deployment sequence
 
@@ -28,4 +30,4 @@ The former UAE subscriber and booking tables were scanned before deployment and 
 5. Set `SCHEDULER_SMTP_HOST`, `SCHEDULER_SMTP_PORT`, `SCHEDULER_SMTP_SECURE`, `SCHEDULER_SMTP_USER`, `SCHEDULER_SMTP_FROM`, `SCHEDULER_ORGANIZER_EMAIL`, and the `SCHEDULER_RECIPIENT_*` routing addresses. Set `SCHEDULER_SMTP_PASS` as an Amplify secret through a hidden prompt, never in source control or a shell argument.
 6. Deploy preview, verify the homepage and preserved routes, then submit one controlled newsletter signup and confirm its DynamoDB write. Verify scheduler validation without sending an unsolicited invitation. Deploy production after those checks pass.
 
-The generated `amplify.jsonc` was validated locally with `pnpm dlx @aws-amplifygen3/adapter-nextjs@1.0.2`; it produced the full site and both dynamic API routes. The public domain and DNS cutover can be configured after the default Amplify URL is healthy.
+The generated `amplify.jsonc` was validated locally with `pnpm dlx @aws-amplifygen3/adapter-nextjs@1.0.2`; it produced the full site and both dynamic API routes. The default Amplify production URL is live. A custom domain and DNS cutover have not been configured.
