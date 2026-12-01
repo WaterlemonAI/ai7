@@ -10,7 +10,7 @@ export function Announcements() {
       <div className="mx-auto max-w-7xl px-6">
         <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
-            <p className="font-mono text-xs uppercase tracking-widest text-primary">Latest from AI7Lab</p>
+            <p className="font-mono text-xs uppercase tracking-widest text-primary">Latest from AI7</p>
             <h2 className="mt-4 max-w-2xl text-balance text-3xl font-semibold tracking-tight sm:text-4xl">
               New products, fresh research, and the people moving it forward.
             </h2>

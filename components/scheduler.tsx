@@ -93,8 +93,8 @@ export function SchedulerModal() {
   if (!open) return null
   return <div className="scheduler-overlay" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setOpen(false) }}><div ref={dialogRef} className="scheduler-dialog" role="dialog" aria-modal="true" aria-labelledby="scheduler-title">
     <button className="scheduler-close" type="button" onClick={() => setOpen(false)} aria-label="Close scheduler"><X /></button>
-    {status === 'success' ? <div className="scheduler-success"><span>✓</span><p className="scheduler-eyebrow">Meeting confirmed</p><h2 id="scheduler-title">Your time is reserved.</h2><p>Check your inbox for two messages: a booking confirmation and a separate calendar invitation. The relevant AI7Lab team will receive the meeting details.</p><button type="button" onClick={() => setOpen(false)}>Close</button></div> : <>
-      <p className="scheduler-eyebrow">AI7Lab / Schedule a conversation</p><h2 id="scheduler-title">Pick a time that works.</h2><p className="scheduler-intro">Thirty-minute conversations, Monday to Friday, 9:00 AM–5:00 PM Gulf Standard Time. Your selected time is also shown in your timezone.</p>
+    {status === 'success' ? <div className="scheduler-success"><span>✓</span><p className="scheduler-eyebrow">Meeting confirmed</p><h2 id="scheduler-title">Your time is reserved.</h2><p>Check your inbox for two messages: a booking confirmation and a separate calendar invitation. The relevant AI7 team will receive the meeting details.</p><button type="button" onClick={() => setOpen(false)}>Close</button></div> : <>
+      <p className="scheduler-eyebrow">AI7 / Schedule a conversation</p><h2 id="scheduler-title">Pick a time that works.</h2><p className="scheduler-intro">Thirty-minute conversations, Monday to Friday, 9:00 AM–5:00 PM Gulf Standard Time. Your selected time is also shown in your timezone.</p>
       <form onSubmit={submit}>
         <label className="scheduler-honeypot" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" /></label>
         <div className="scheduler-grid"><label>Your name<input ref={nameRef} name="name" autoComplete="name" required /></label><label>Work email<input name="email" type="email" autoComplete="email" required /></label><label>Phone number<input name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="+971 50 123 4567" required /></label><label>Organisation<input name="organisation" autoComplete="organization" required /></label></div>
@@ -105,7 +105,7 @@ export function SchedulerModal() {
         <label>What should work better? <small>Optional</small><textarea name="notes" rows={3} placeholder="Give the team enough context to prepare." /></label>
         {message && <p className="scheduler-error" role="alert">{message}</p>}
         <button className="scheduler-submit" type="submit" disabled={status === 'sending'}>{status === 'sending' ? 'Reserving…' : 'Confirm meeting'}<span>↗</span></button>
-        <small className="scheduler-disclosure">You receive a branded confirmation email and a separate calendar invitation. Optional attendees and the relevant AI7Lab team receive the invitation.</small>
+        <small className="scheduler-disclosure">You receive a branded confirmation email and a separate calendar invitation. Optional attendees and the relevant AI7 team receive the invitation.</small>
       </form>
     </>}
   </div></div>

@@ -19,7 +19,7 @@ export function WhyUAE() {
               Built in the UAE. Listening to the region. Ready for the world.
             </h2>
             <p className="mt-5 text-pretty leading-relaxed text-muted-foreground">
-              AI7Lab sits close to ambitious enterprises, multilingual markets, and fast-moving customer
+              AI7 sits close to ambitious enterprises, multilingual markets, and fast-moving customer
               needs. That makes the UAE an exceptional place to combine research with commercial signal
               and build products for the GCC and beyond.
             </p>

@@ -12,8 +12,8 @@ import {
 } from 'lucide-react'
 import './preview.css'
 
-const contactHref = 'mailto:contact@ai7lab.net?subject=ai7global%20enquiry'
-const partnershipHref = 'mailto:contact@ai7lab.net?subject=ai7global%20trust%20solution%20partnership'
+const contactHref = 'mailto:contact@ai7global.com?subject=ai7global%20enquiry'
+const partnershipHref = 'mailto:contact@ai7global.com?subject=ai7global%20trust%20solution%20partnership'
 
 export default function Ai7GlobalPreview() {
   return (
@@ -62,7 +62,7 @@ export default function Ai7GlobalPreview() {
               <div className="ag-hero-panel-top"><span>THE PORTFOLIO</span><span>01 / 02</span></div>
               <a className="ag-hero-product" href="#kycprobe">
                 <div className="ag-hero-product-line"><span className="ag-product-kind">API PLATFORM</span><ArrowUpRight size={17} aria-hidden="true" /></div>
-                <Image src="/brands/kycprobe-logo-dark.png" alt="KYCProbe by AI7Lab" width={849} height={310} className="ag-logo ag-logo-kyc" priority />
+                <span className="ag-kyc-brand"><Image src="/brands/kycprobe-logo-dark.png" alt="KYCProbe" width={849} height={310} className="ag-logo ag-logo-kyc" priority /><span className="ag-kyc-brand-by">by AI7</span></span>
                 <p><strong>100K</strong> checks monthly across its API platform.</p>
               </a>
               <a className="ag-hero-product" href="#vendoreye">
@@ -86,7 +86,7 @@ export default function Ai7GlobalPreview() {
             <div className="ag-platform-grid">
               <article className="ag-platform-card ag-kyc-card" id="kycprobe" aria-labelledby="kyc-title">
                 <div className="ag-card-top"><span>01 / VERIFICATION INFRASTRUCTURE</span><span className="ag-type">API PLATFORM</span></div>
-                <div className="ag-card-logo"><Image src="/brands/kycprobe-logo-dark.png" alt="KYCProbe by AI7Lab" width={849} height={310} className="ag-logo ag-logo-kyc" /></div>
+                <div className="ag-card-logo"><span className="ag-kyc-brand"><Image src="/brands/kycprobe-logo-dark.png" alt="KYCProbe" width={849} height={310} className="ag-logo ag-logo-kyc" /><span className="ag-kyc-brand-by">by AI7</span></span></div>
                 <h3 id="kyc-title">Verification built into your product.</h3>
                 <p className="ag-card-lead">KYCProbe is an API platform for onboarding, identity and business checks, financial crime screening, document intelligence and ongoing monitoring. Trust providers and regulated teams can compose the checks their own journeys require.</p>
                 <div className="ag-metric-proof ag-kyc-proof"><strong>100K</strong><span>checks monthly<br />on KYCProbe</span><ArrowUpRight size={21} aria-hidden="true" /></div>
@@ -183,9 +183,9 @@ export default function Ai7GlobalPreview() {
       <footer className="ag-footer">
         <div className="ag-container ag-footer-main">
           <div><a className="ag-brand" href="#top"><span className="ag-brand-mark"><Globe2 size={19} aria-hidden="true" /></span><span>ai7global</span></a><p>Products and partnerships for trust.</p></div>
-          <nav aria-label="Footer navigation"><a href="/products">All platforms</a><a href="/partners">Partnerships</a><a href="/enterprise-ai">Enterprise</a><a href="/technology">Technology</a><a href="/insights">Insights</a><a href="/vision">Company</a><a href="/ai7lab">AI7Lab</a><a href={contactHref}>Contact</a></nav>
+          <nav aria-label="Footer navigation"><a href="/products">All platforms</a><a href="/partners">Partnerships</a><a href="/enterprise-ai">Enterprise</a><a href="/technology">Technology</a><a href="/insights">Insights</a><a href="/vision">Company</a><a href="/ai7lab">AI7</a><a href={contactHref}>Contact</a></nav>
         </div>
-        <div className="ag-container ag-footer-bottom"><span>© {new Date().getFullYear()} ai7global</span><span>Built by AI7Lab · Dubai</span><a href="mailto:contact@ai7lab.net">contact@ai7lab.net</a></div>
+        <div className="ag-container ag-footer-bottom"><span>© {new Date().getFullYear()} ai7global</span><span>Built by AI7 · Dubai</span><a href="mailto:contact@ai7global.com">contact@ai7global.com</a></div>
       </footer>
     </div>
   )

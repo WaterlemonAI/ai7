@@ -17,7 +17,7 @@ export function EvidenceEngine() {
 
       <div className="production-evidence__engine" aria-hidden="true">
         <i /><i />
-        <Image src="/ai7lab-logo.png" alt="" width={607} height={300} priority />
+        <Image src="/ai7global-icon.svg" alt="" width={64} height={64} priority />
       </div>
       <div className="production-evidence__flow" aria-hidden="true"><i /></div>
 

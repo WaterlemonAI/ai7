@@ -7,14 +7,14 @@ import { pageMetadata } from "@/lib/seo"
 
 export const metadata: Metadata = pageMetadata({
   title: "Contact",
-  description: "Talk to AI7Lab in Dubai about Vendoreye, RoleField, Taed, or an enterprise problem that agentic AI could solve.",
+  description: "Talk to AI7 in Dubai about Vendoreye, RoleField, Taed, or an enterprise problem that agentic AI could solve.",
   path: "/contact",
   keywords: ['AI company Dubai contact', 'enterprise AI UAE'],
 })
 
 const details = [
   { icon: MapPin, label: "Headquarters", value: "Dubai, United Arab Emirates" },
-  { icon: Mail, label: "Email", value: "contact@ai7lab.net", href: "mailto:contact@ai7lab.net" },
+  { icon: Mail, label: "Email", value: "contact@ai7global.com", href: "mailto:contact@ai7global.com" },
   { icon: Building2, label: "For", value: "Product teams, enterprises & delivery partners" },
 ]
 
@@ -25,7 +25,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
       <PageHeader
         eyebrow="Contact"
         title="Bring us the problem worth solving."
-        description="Tell us where work is slow, expensive, fragmented or constrained. We’ll help determine whether an AI7Lab product fits—or frame a focused path from problem to operated outcome."
+        description="Tell us where work is slow, expensive, fragmented or constrained. We’ll help determine whether an AI7 product fits—or frame a focused path from problem to operated outcome."
       />
 
       <section>

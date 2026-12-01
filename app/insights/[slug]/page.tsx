@@ -24,10 +24,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description,
-    keywords: [post.primaryKeyword, `${post.industry} AI`, blogProducts[post.product].name, 'enterprise AI', 'AI7Lab'].map(canonicalBrandText),
-    authors: [{ name: 'AI7Lab Research & Product Team', url: siteUrl }],
+    keywords: [post.primaryKeyword, `${post.industry} AI`, blogProducts[post.product].name, 'enterprise AI', 'AI7'].map(canonicalBrandText),
+    authors: [{ name: 'AI7 Research & Product Team', url: siteUrl }],
     alternates: { canonical: `/insights/${slug}` },
-    openGraph: { title, description, url: `/insights/${slug}`, siteName: 'AI7Lab', locale: 'en_AE', type: 'article', publishedTime: post.publishedAt, modifiedTime: post.publishedAt, section: post.industry, tags: [post.primaryKeyword, post.industry, blogProducts[post.product].name].map(canonicalBrandText), authors: ['AI7Lab'], images: [{ url: image, width: 1200, height: 630, alt: title }] },
+    openGraph: { title, description, url: `/insights/${slug}`, siteName: 'AI7', locale: 'en_AE', type: 'article', publishedTime: post.publishedAt, modifiedTime: post.publishedAt, section: post.industry, tags: [post.primaryKeyword, post.industry, blogProducts[post.product].name].map(canonicalBrandText), authors: ['AI7'], images: [{ url: image, width: 1200, height: 630, alt: title }] },
     twitter: { card: 'summary_large_image', title, description, images: [image] },
   }
 }
@@ -45,7 +45,7 @@ export default async function InsightArticle({ params }: Props) {
   const articleSchema = {
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: canonicalBrandText(post.title), description: canonicalBrandText(post.description),
     image: [imageUrl], datePublished: post.publishedAt, dateModified: post.publishedAt,
-    author: { '@type': 'Organization', name: 'AI7Lab', url: siteUrl }, publisher: { '@type': 'Organization', name: 'AI7Lab', logo: { '@type': 'ImageObject', url: `${siteUrl}/ai7lab-logo.png` } },
+    author: { '@type': 'Organization', name: 'AI7', url: siteUrl }, publisher: { '@type': 'Organization', name: 'AI7', logo: { '@type': 'ImageObject', url: `${siteUrl}/ai7global-icon.png` } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${siteUrl}/insights/${post.slug}` }, about: [post.industry, product.name, post.primaryKeyword], inLanguage: 'en',
   }
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: post.faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }

@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Agentic AI Products',
-  description: 'Explore Vendoreye supplier intelligence and RoleField customer operations AI, with Taed visual and document intelligence from the AI7Lab technology lab.',
+  description: 'Explore Vendoreye supplier intelligence and RoleField customer operations AI, with Taed visual and document intelligence from the AI7 technology lab.',
   path: '/products',
   keywords: ['agentic AI products', 'Vendoreye', 'RoleField', 'supplier intelligence', 'customer operations AI'],
 })

@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   generator: 'Next.js',
   applicationName: 'ai7global',
   creator: 'ai7global',
-  publisher: 'AI7Lab',
+  publisher: 'AI7',
   category: 'technology',
   referrer: 'origin-when-cross-origin',
   robots: process.env.NEXT_PUBLIC_DEPLOY_ENV === 'staging'
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [{ url: '/ai7global-icon.svg', type: 'image/svg+xml' }],
     shortcut: '/ai7global-icon.svg',
-    apple: '/ai7global-icon.svg',
+    apple: '/ai7global-icon.png',
   },
   manifest: '/manifest.webmanifest',
   alternates: { canonical: '/' },
@@ -94,12 +94,13 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': `${siteUrl}/#organization`,
-    name: 'AI7Lab',
+    name: 'AI7',
+    legalName: 'AI7 Technologies DWC-LLC',
     url: siteUrl,
-    logo: { '@type': 'ImageObject', url: `${siteUrl}/ai7lab-logo.png`, width: 600, height: 315 },
+    logo: { '@type': 'ImageObject', url: `${siteUrl}/ai7global-icon.png`, width: 64, height: 64 },
     sameAs: [linkedInUrl],
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
-    contactPoint: { '@type': 'ContactPoint', email: 'contact@ai7lab.net', contactType: 'business inquiries', areaServed: 'AE', availableLanguage: ['English', 'Arabic'] },
+    contactPoint: { '@type': 'ContactPoint', email: 'contact@ai7global.com', contactType: 'business inquiries', areaServed: 'AE', availableLanguage: ['English', 'Arabic'] },
   }
   const website = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${siteUrl}/#website`, url: siteUrl, name: 'ai7global', description: defaultDescription, publisher: { '@id': `${siteUrl}/#organization` }, inLanguage: 'en' }
 
@@ -109,8 +110,8 @@ export default function RootLayout({
       className={`${inter.variable} ${ibmPlexSans.variable} ${jetbrainsMono.variable} bg-background`}
     >
       <head>
-        <link rel="alternate" type="text/plain" href="/llms.txt" title="AI7Lab LLM index" />
-        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI7Lab full LLM context" />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="AI7 LLM index" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI7 full LLM context" />
       </head>
       <body className="font-sans antialiased">
         <Script

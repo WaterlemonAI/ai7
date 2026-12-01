@@ -10,7 +10,7 @@ const columns = [
       { label: 'Vision', href: '/vision' },
       { label: 'Enterprise AI', href: '/enterprise-ai' },
       { label: 'Technology', href: '/technology' },
-      { label: 'AI7Lab', href: '/ai7lab' },
+      { label: 'AI7', href: '/ai7lab' },
       { label: 'Contact', href: '/contact' },
     ],
   },
@@ -71,15 +71,15 @@ export function Footer() {
           <div>
             <p>© {formatBrand(new Date().getFullYear())} ai7global. All rights reserved.</p>
             <p className="mt-2 text-xs text-[#888]">
-              AI7LAB Tech Innovation Limited, DIFC, Dubai, UAE
+              AI7 Technologies DWC-LLC · Dubai, UAE
             </p>
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-3">
             <a href={linkedInUrl} target="_blank" rel="noreferrer" className="transition-colors hover:text-white">
               LinkedIn
             </a>
-            <a href="mailto:contact@ai7lab.net" className="break-all transition-colors hover:text-white">
-              contact@ai7lab.net
+            <a href="mailto:contact@ai7global.com" className="break-all transition-colors hover:text-white">
+              contact@ai7global.com
             </a>
           </div>
         </div>

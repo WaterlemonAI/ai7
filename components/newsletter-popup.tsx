@@ -102,10 +102,10 @@ export function NewsletterPopup() {
     <div className="newsletter-overlay" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) close() }}>
       <div ref={dialogRef} className="newsletter-dialog" role="dialog" aria-modal="true" aria-labelledby="newsletter-title" aria-describedby="newsletter-description">
         <button type="button" className="newsletter-close" onClick={close} aria-label="Close newsletter signup"><X aria-hidden="true" /></button>
-        <p className="newsletter-eyebrow">AI7Lab / Signal, not noise</p>
+        <p className="newsletter-eyebrow">AI7 / Signal, not noise</p>
         <h2 id="newsletter-title">Choose what reaches your inbox.</h2>
         <p id="newsletter-description">A focused dispatch from the lab. Select only the signals useful to you.</p>
-        {status === 'success' ? <div className="newsletter-success" role="status"><span>✓</span><h3>You’re subscribed.</h3><p>Your selected AI7Lab signals will reach this inbox.</p><button type="button" onClick={close}>Close</button></div> : <form onSubmit={submit}>
+        {status === 'success' ? <div className="newsletter-success" role="status"><span>✓</span><h3>You’re subscribed.</h3><p>Your selected AI7 signals will reach this inbox.</p><button type="button" onClick={close}>Close</button></div> : <form onSubmit={submit}>
           <label className="scheduler-honeypot" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" /></label>
           <label className="newsletter-email">Work email<input ref={emailRef} type="email" name="email" autoComplete="email" placeholder="you@company.com" required /></label>
           <fieldset><legend>Topics</legend><div className="newsletter-topics">{topics.map((topic) => <label key={topic}><input type="checkbox" name="topics" value={topic} defaultChecked={topic === 'Product Insights'} /><span>{topic}</span></label>)}</div></fieldset>

@@ -60,6 +60,6 @@ export async function POST(request: Request) {
     }
     return NextResponse.json({ ok: true, bookingId })
   } catch {
-    return NextResponse.json({ error: 'The meeting could not be booked. Please try again or email contact@ai7lab.net.' }, { status: 500 })
+    return NextResponse.json({ error: 'The meeting could not be booked. Please try again or email contact@ai7global.com.' }, { status: 500 })
   }
 }

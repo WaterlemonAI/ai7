@@ -14,7 +14,7 @@ export function CoreTeam() {
               <h2 className="mt-4 max-w-3xl text-balance text-3xl font-semibold tracking-tight md:text-4xl">Built by operators, technologists, and researchers.</h2>
             </div>
             <a href={linkedInUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-medium hover:text-primary">
-              Follow AI7Lab <Share2 className="h-4 w-4" />
+              Follow AI7 <Share2 className="h-4 w-4" />
             </a>
           </Reveal>
 
@@ -50,7 +50,7 @@ export function CoreTeam() {
           </div>
           <div className="mt-10 border-t border-primary/20 pt-7">
             <p className="text-sm font-medium leading-7 text-primary">Core team × access to 130+ qualified AI engineers &amp; developers across the ecosystem × technology partners × GTM partners</p>
-            <p className="mt-3 text-sm leading-7 text-muted-foreground">AI7Lab stays focused at the center while scaling specialist capability around each program.</p>
+            <p className="mt-3 text-sm leading-7 text-muted-foreground">AI7 stays focused at the center while scaling specialist capability around each program.</p>
           </div>
         </div>
       </section>

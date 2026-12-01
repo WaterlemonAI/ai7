@@ -62,6 +62,9 @@ body:has(#ai7global-preview) > .newsletter-overlay { display: none !important; }
 .ag-product-kind { font-size: 10px; font-weight: 600; letter-spacing: .11em; }
 .ag-logo { display: block; height: auto; object-fit: contain; object-position: left center; }
 .ag-logo-kyc { width: 185px; height: 65px; }
+.ag-kyc-brand { position: relative; display: inline-block; width: 185px; height: 65px; }
+.ag-kyc-brand .ag-logo-kyc { clip-path: polygon(0 0, 73% 0, 73% 39%, 100% 39%, 100% 100%, 0 100%); }
+.ag-kyc-brand-by { position: absolute; top: 24%; left: 74%; color: #29267d; font-size: 7px; font-weight: 700; line-height: 1; white-space: nowrap; }
 .ag-logo-vendor { width: 181px; height: 59px; }
 .ag-hero-product p { margin: 4px 0 0; color: #666; font-size: 13px; line-height: 1.6; }
 .ag-hero-product p strong { color: var(--ag-navy); font-size: 16px; font-weight: 600; }
@@ -79,6 +82,7 @@ body:has(#ai7global-preview) > .newsletter-overlay { display: none !important; }
 .ag-vendor-card .ag-type { color: #333; background: #f2f2f0; }
 .ag-card-logo { height: 113px; display: flex; align-items: center; }
 .ag-card-logo .ag-logo-kyc { width: 200px; height: 74px; }
+.ag-card-logo .ag-kyc-brand { width: 200px; height: 74px; }
 .ag-card-logo .ag-logo-vendor { width: 209px; height: 72px; }
 .ag-platform-card h3 { max-width: 455px; margin-bottom: 13px; color: var(--ag-navy); font-size: clamp(25px,2.3vw,34px); line-height: 1.22; letter-spacing: -.045em; font-weight: 500; }
 .ag-card-lead { margin: 0 0 25px; color: var(--ag-muted); font-size: 14px; line-height: 1.75; }
