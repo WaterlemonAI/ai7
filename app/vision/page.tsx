@@ -103,7 +103,7 @@ export default function VisionPage() {
             <span>Research to production</span>
           </div>
 
-          <div className="mt-12 grid border-l border-t border-border sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid border-l border-t border-border sm:grid-cols-2">
             {team.map((member, index) => (
               <article
                 key={member.name}

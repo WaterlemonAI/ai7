@@ -191,26 +191,11 @@ export const team: TeamMember[] = [
     bio: 'Advances AI7’s model research and turns new intelligence capabilities into product foundations.',
   },
   {
-    name: 'Taha Siddiqui',
-    photo: '/team/taha-siddiqui.jpeg',
-    photoPosition: 'center 18%',
-    role: 'Product & Technology Lead',
-    focus: 'Product · Technology · Delivery',
-    bio: 'Leads product and technology across AI7, turning operational problems into clear product direction and production-ready systems.',
-  },
-  {
     name: 'Zainab Khan',
     photo: '/team/zainab-khan.jpg',
     role: 'Product & Operations',
     focus: 'Product · Customer · Operations',
     bio: 'Works across product delivery, customer operations, and the feedback loops that shape AI7 products.',
-  },
-  {
-    name: 'Vikram Kapoor',
-    photo: '/team/vikram-kapoor.jpeg',
-    role: 'Sales & Partnership Lead',
-    focus: 'Sales · Partnerships · Growth',
-    bio: 'Leads sales and partnerships, connecting organisations and ecosystem partners with the right AI7 products and delivery path.',
   },
   {
     name: 'Saddam Rajput',

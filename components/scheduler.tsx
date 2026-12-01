@@ -13,7 +13,7 @@ const times = Array.from({ length: 16 }, (_, index) => {
   return `${hour}:${minute}`
 })
 
-const interests = ['General business problem', 'Vendoreye', 'RoleField', 'Enterprise AI', 'Partnership']
+const interests = ['General business problem', 'KYCProbe', 'Vendoreye', 'RoleField', 'Enterprise AI', 'Partnership']
 
 function dateInDubai(offsetDays = 0) {
   const date = new Date(Date.now() + offsetDays * 86400000)

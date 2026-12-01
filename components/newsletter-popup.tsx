@@ -1,11 +1,17 @@
 'use client'
 
-import { FormEvent, useEffect, useRef, useState } from 'react'
+import { FormEvent, useEffect, useRef, useState, type ReactNode } from 'react'
 import { X } from 'lucide-react'
 import { usePathname } from 'next/navigation'
+import { cn } from '@/lib/utils'
 
 const sessionKey = 'ai7-newsletter-shown-v1'
+const newsletterEvent = 'ai7:open-newsletter'
 const topics = ['AI News', 'Product Insights', 'Releases']
+
+export function NewsletterTrigger({ children, className }: { children: ReactNode; className?: string }) {
+  return <button type="button" className={cn('cursor-pointer', className)} onClick={() => window.dispatchEvent(new Event(newsletterEvent))}>{children}</button>
+}
 
 function wasShownThisSession() {
   try { return window.sessionStorage.getItem(sessionKey) === 'shown' }
@@ -24,6 +30,17 @@ export function NewsletterPopup() {
   const [status, setStatus] = useState<'idle' | 'sending' | 'success'>('idle')
   const dialogRef = useRef<HTMLDivElement>(null)
   const emailRef = useRef<HTMLInputElement>(null)
+
+  useEffect(() => {
+    function openFromTrigger() {
+      markShownThisSession()
+      setError('')
+      setStatus('idle')
+      setOpen(true)
+    }
+    window.addEventListener(newsletterEvent, openFromTrigger)
+    return () => window.removeEventListener(newsletterEvent, openFromTrigger)
+  }, [])
 
   useEffect(() => {
     if (pathname === '/' || pathname.startsWith('/preview/ai7global')) { setOpen(false); return }
@@ -102,9 +119,9 @@ export function NewsletterPopup() {
     <div className="newsletter-overlay" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) close() }}>
       <div ref={dialogRef} className="newsletter-dialog" role="dialog" aria-modal="true" aria-labelledby="newsletter-title" aria-describedby="newsletter-description">
         <button type="button" className="newsletter-close" onClick={close} aria-label="Close newsletter signup"><X aria-hidden="true" /></button>
-        <p className="newsletter-eyebrow">AI7 / Signal, not noise</p>
+        <p className="newsletter-eyebrow">AI7 / Newsletter</p>
         <h2 id="newsletter-title">Choose what reaches your inbox.</h2>
-        <p id="newsletter-description">A focused dispatch from the lab. Select only the signals useful to you.</p>
+        <p id="newsletter-description">Product, compliance, and AI notes from AI7. Select the topics useful to you.</p>
         {status === 'success' ? <div className="newsletter-success" role="status"><span>✓</span><h3>You’re subscribed.</h3><p>Your selected AI7 signals will reach this inbox.</p><button type="button" onClick={close}>Close</button></div> : <form onSubmit={submit}>
           <label className="scheduler-honeypot" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" /></label>
           <label className="newsletter-email">Work email<input ref={emailRef} type="email" name="email" autoComplete="email" placeholder="you@company.com" required /></label>

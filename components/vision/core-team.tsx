@@ -19,7 +19,7 @@ export function CoreTeam() {
           </Reveal>
 
           <p className="mt-7 max-w-3xl text-base leading-8 text-muted-foreground">The core team sets direction, builds the underlying IP, works with customers, and orchestrates a much larger technical and commercial ecosystem.</p>
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2">
             {team.map((member, index) => (
               <Reveal key={member.name} delay={(index % 3) * 70}>
                 <article className="flex h-full flex-col rounded-2xl border border-border bg-card p-7">

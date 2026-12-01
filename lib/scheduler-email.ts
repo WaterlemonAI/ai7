@@ -27,6 +27,7 @@ const siteUrl = 'https://www.ai7lab.net'
 const logoUrl = `${siteUrl}/ai7global-icon.png`
 
 const focusCopy: Record<string, string> = {
+  KYCProbe: 'We’ll focus the conversation on verification APIs, onboarding checks and financial crime screening for your workflows.',
   Vendoreye: 'We’ll focus the conversation on supplier discovery, qualification, evidence and opportunity intelligence.',
   RoleField: 'We’ll focus the conversation on support, calling and call-centre operations, including Seer kiosk AI.',
   'Enterprise AI': 'We’ll focus the conversation on the operational problem, its measurable baseline and a responsible route to production.',
@@ -64,6 +65,7 @@ function buildIcs(booking: BookingDetails, settings: MailSettings, recipients: s
 
 export function recipientFor(interest: string, env: NodeJS.ProcessEnv = process.env) {
   const mapping: Record<string, string | undefined> = {
+    KYCProbe: env.SCHEDULER_RECIPIENT_KYCPROBE,
     Vendoreye: env.SCHEDULER_RECIPIENT_VENDOREYE,
     RoleField: env.SCHEDULER_RECIPIENT_ROLEFIELD,
     'Enterprise AI': env.SCHEDULER_RECIPIENT_ENTERPRISE,

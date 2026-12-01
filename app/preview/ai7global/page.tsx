@@ -1,5 +1,7 @@
 import Image from 'next/image'
 import { AnimatedLogo } from '@/components/animated-logo'
+import { NewsletterTrigger } from '@/components/newsletter-popup'
+import { SchedulerTrigger } from '@/components/scheduler'
 import {
   ArrowRight,
   ArrowUpRight,
@@ -14,7 +16,6 @@ import {
 import './preview.css'
 
 const contactHref = 'mailto:contact@ai7global.com?subject=AI7%20enquiry'
-const partnershipHref = 'mailto:contact@ai7global.com?subject=AI7%20trust%20solution%20partnership'
 
 export default function AI7Home() {
   return (
@@ -32,7 +33,7 @@ export default function AI7Home() {
             <a href="#enterprise">Enterprise</a>
             <a href="/insights">Insights</a>
           </nav>
-          <a className="ag-header-cta" href={contactHref}>Talk to our team <ArrowUpRight size={15} aria-hidden="true" /></a>
+          <SchedulerTrigger className="ag-header-cta">Talk to our team <ArrowUpRight size={15} aria-hidden="true" /></SchedulerTrigger>
           <details className="ag-mobile-menu">
             <summary aria-label="Open navigation"><Menu size={22} aria-hidden="true" /></summary>
             <nav aria-label="Mobile navigation">
@@ -40,7 +41,7 @@ export default function AI7Home() {
               <a href="#partnerships">Partnerships</a>
               <a href="#enterprise">Enterprise</a>
               <a href="/insights">Insights</a>
-              <a href={contactHref}>Talk to our team</a>
+              <SchedulerTrigger>Talk to our team</SchedulerTrigger>
             </nav>
           </details>
         </div>
@@ -127,7 +128,7 @@ export default function AI7Home() {
                 <span><b>02</b> Add checks that fit the use case</span>
                 <span><b>03</b> Keep decisions clear for reviewers</span>
               </div>
-              <a className="ag-button ag-button-light" href={partnershipHref}>Discuss a partnership <ArrowUpRight size={17} aria-hidden="true" /></a>
+              <SchedulerTrigger interest="Partnership" className="ag-button ag-button-light">Discuss a partnership <ArrowUpRight size={17} aria-hidden="true" /></SchedulerTrigger>
             </div>
           </div>
         </section>
@@ -175,12 +176,16 @@ export default function AI7Home() {
         <section className="ag-final" aria-labelledby="final-title">
           <div className="ag-container ag-final-inner">
             <div><p className="ag-eyebrow ag-eyebrow-light">LET’S TALK</p><h2 id="final-title">Building a trust product or buying one?</h2><p>Tell us what you need to verify, govern or connect. We’ll route the conversation to the right product or team.</p></div>
-            <a className="ag-button ag-button-light" href={contactHref}>Contact AI7 <ArrowUpRight size={18} aria-hidden="true" /></a>
+            <SchedulerTrigger className="ag-button ag-button-light">Schedule a meeting <ArrowUpRight size={18} aria-hidden="true" /></SchedulerTrigger>
           </div>
         </section>
       </div>
 
       <footer className="ag-footer">
+        <div className="ag-container ag-newsletter">
+          <div><p className="ag-eyebrow ag-eyebrow-light">AI7 NEWSLETTER</p><h2>Useful updates, on your terms.</h2><p>Choose the product, compliance, and AI notes you want to receive.</p></div>
+          <NewsletterTrigger className="ag-button ag-button-light">Subscribe to newsletter <ArrowUpRight size={17} aria-hidden="true" /></NewsletterTrigger>
+        </div>
         <div className="ag-container ag-footer-main">
           <div><a className="ag-brand" href="#top" aria-label="AI7 home"><AnimatedLogo onDark /></a><p>Products and partnerships for trust.</p></div>
           <nav aria-label="Footer navigation"><a href="/products">All platforms</a><a href="/partners">Partnerships</a><a href="/enterprise-ai">Enterprise</a><a href="/technology">Technology</a><a href="/insights">Insights</a><a href="/vision">Company</a><a href="/ai7">AI7</a><a href={contactHref}>Contact</a></nav>

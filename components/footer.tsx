@@ -2,6 +2,8 @@ import { formatBrand } from '@/lib/brand-text'
 import Link from 'next/link'
 import { AnimatedLogo } from './animated-logo'
 import { linkedInUrl, products } from '@/lib/site'
+import { NewsletterTrigger } from './newsletter-popup'
+import { SchedulerTrigger } from './scheduler'
 
 const columns = [
   {
@@ -37,7 +39,18 @@ export function Footer() {
   return (
     <footer className="border-t border-white/10 bg-[#294f8f] text-white">
       <div className="mx-auto max-w-7xl px-5 sm:px-6 py-12 sm:py-16">
-        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 sm:gap-12 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
+        <div className="flex flex-col gap-6 border-b border-white/20 pb-10 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p className="text-[11px] font-semibold uppercase tracking-[.12em] text-[#dce7f5]">AI7 Newsletter</p>
+            <h2 className="mt-2 text-2xl font-medium tracking-[-.04em] text-white">Useful updates, on your terms.</h2>
+            <p className="mt-2 text-sm text-[#dce7f5]">Choose the product, compliance, and AI notes you want to receive.</p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <NewsletterTrigger className="inline-flex min-h-11 items-center justify-center rounded-full bg-white px-5 text-sm font-medium text-[#294f8f] transition-colors hover:bg-[#edf3fb]">Subscribe to newsletter</NewsletterTrigger>
+            <SchedulerTrigger className="inline-flex min-h-11 items-center justify-center rounded-full border border-white/50 px-5 text-sm font-medium text-white transition-colors hover:bg-white/10">Book a meeting</SchedulerTrigger>
+          </div>
+        </div>
+        <div className="grid grid-cols-1 gap-8 pt-12 sm:grid-cols-2 sm:gap-12 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div className="sm:col-span-2 md:col-span-1">
             <Link href="/" className="flex items-center" aria-label="AI7 home">
               <AnimatedLogo onDark />
