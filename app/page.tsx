@@ -1,18 +1,18 @@
 import type { Metadata } from 'next'
-import { RehaulHomePage } from '@/components/rehaul/home-page'
+import Ai7GlobalPreview from './preview/ai7global/page'
 import { pageMetadata } from '@/lib/seo'
 
-const title = 'AI7Lab | Agentic AI Products Built for Real Work'
+const title = 'ai7global | AI products for compliance and trust'
 export const metadata: Metadata = {
   ...pageMetadata({
     title,
-    description: 'AI7Lab creates agentic AI products and works with leading organisations to reduce cost, improve efficiency, and build new operational capability.',
+    description: 'ai7global builds AI-led compliance and fintech solutions for enterprises and trust providers, including Vendoreye and KYCProbe.',
     path: '/',
-    keywords: ['agentic AI products', 'enterprise AI Dubai', 'supplier intelligence', 'customer operations AI', 'AI automation UAE'],
+    keywords: ['ai7global', 'compliance AI', 'fintech UAE', 'KYCProbe', 'Vendoreye', 'trust solutions'],
   }),
   title: { absolute: title },
 }
 
 export default function HomePage() {
-  return <RehaulHomePage />
+  return <Ai7GlobalPreview />
 }

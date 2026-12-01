@@ -2,6 +2,7 @@
 
 import { FormEvent, useEffect, useRef, useState } from 'react'
 import { X } from 'lucide-react'
+import { usePathname } from 'next/navigation'
 
 const sessionKey = 'ai7lab-newsletter-shown-v1'
 const topics = ['AI News', 'Product Insights', 'Releases']
@@ -17,6 +18,7 @@ function markShownThisSession() {
 }
 
 export function NewsletterPopup() {
+  const pathname = usePathname()
   const [open, setOpen] = useState(false)
   const [error, setError] = useState('')
   const [status, setStatus] = useState<'idle' | 'sending' | 'success'>('idle')
@@ -24,6 +26,7 @@ export function NewsletterPopup() {
   const emailRef = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
+    if (pathname === '/' || pathname.startsWith('/preview/ai7global')) { setOpen(false); return }
     if (wasShownThisSession()) return
     const timer = window.setTimeout(() => {
       markShownThisSession()
@@ -39,7 +42,7 @@ export function NewsletterPopup() {
       window.clearTimeout(timer)
       window.removeEventListener('ai7lab:open-scheduler', deferToScheduler)
     }
-  }, [])
+  }, [pathname])
 
   useEffect(() => {
     if (!open) return

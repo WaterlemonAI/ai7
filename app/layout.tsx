@@ -32,12 +32,12 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'AI7Lab — Agentic AI Products Built for Real Work',
-    template: '%s | AI7Lab',
+    default: 'ai7global — Products and partnerships for trust',
+    template: '%s | ai7global',
   },
   description: defaultDescription,
   keywords: [
-    'AI7Lab',
+    'ai7global',
     'AI research lab',
     'enterprise AI',
     'agentic AI products',
@@ -49,8 +49,8 @@ export const metadata: Metadata = {
     'rolefield.ai',
   ],
   generator: 'Next.js',
-  applicationName: 'AI7Lab',
-  creator: 'AI7Lab',
+  applicationName: 'ai7global',
+  creator: 'ai7global',
   publisher: 'AI7Lab',
   category: 'technology',
   referrer: 'origin-when-cross-origin',
@@ -58,17 +58,17 @@ export const metadata: Metadata = {
     ? { index: false, follow: false, nocache: true }
     : { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
   openGraph: {
-    title: 'AI7Lab — Agentic AI Products Built for Real Work',
+    title: 'ai7global — Products and partnerships for trust',
     description: defaultDescription,
     url: siteUrl,
-    siteName: 'AI7Lab',
+    siteName: 'ai7global',
     locale: 'en_AE',
     type: 'website',
   },
   icons: {
-    icon: [{ url: '/favicon-ai7lab.png', type: 'image/png' }],
-    shortcut: '/favicon-ai7lab.png',
-    apple: '/favicon-ai7lab.png',
+    icon: [{ url: '/ai7global-icon.svg', type: 'image/svg+xml' }],
+    shortcut: '/ai7global-icon.svg',
+    apple: '/ai7global-icon.svg',
   },
   manifest: '/manifest.webmanifest',
   alternates: { canonical: '/' },
@@ -101,7 +101,7 @@ export default function RootLayout({
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
     contactPoint: { '@type': 'ContactPoint', email: 'contact@ai7lab.net', contactType: 'business inquiries', areaServed: 'AE', availableLanguage: ['English', 'Arabic'] },
   }
-  const website = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${siteUrl}/#website`, url: siteUrl, name: 'AI7Lab', description: defaultDescription, publisher: { '@id': `${siteUrl}/#organization` }, inLanguage: 'en' }
+  const website = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${siteUrl}/#website`, url: siteUrl, name: 'ai7global', description: defaultDescription, publisher: { '@id': `${siteUrl}/#organization` }, inLanguage: 'en' }
 
   return (
     <html

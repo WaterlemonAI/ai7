@@ -4,11 +4,11 @@ export const siteUrl = 'https://www.ai7lab.net'
 export const linkedInUrl = 'https://www.linkedin.com/company/ai7lab/'
 
 export const nav = [
-  { label: 'Products', href: '/products' },
-  { label: 'Enterprise AI', href: '/enterprise-ai' },
+  { label: 'Platforms', href: '/products' },
+  { label: 'Partnerships', href: '/partners' },
+  { label: 'Enterprise', href: '/enterprise-ai' },
   { label: 'Technology', href: '/technology' },
   { label: 'Insights', href: '/insights' },
-  { label: 'Company', href: '/vision' },
 ]
 
 export type Product = {

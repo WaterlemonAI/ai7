@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 import { canonicalBrandText } from './brand-text'
 
-export const brandName = 'AI7Lab'
+export const brandName = 'ai7global'
 export const defaultDescription =
-  'AI7Lab creates agentic AI products and works with leading organisations to solve business problems, reduce cost, improve efficiency, and build new operational capability.'
+  'ai7global builds AI-led compliance and fintech solutions for enterprises and trust providers, including Vendoreye and KYCProbe.'
 
 export function pageMetadata({
   title,
@@ -20,7 +20,7 @@ export function pageMetadata({
   description = canonicalBrandText(description)
   keywords = keywords.map(canonicalBrandText)
   const socialTitle = title.startsWith(brandName) ? title : `${title} | ${brandName}`
-  const socialImage = { url: '/opengraph-image', width: 1200, height: 630, alt: 'AI7Lab — agentic AI products built for real work' }
+  const socialImage = { url: '/opengraph-image', width: 1200, height: 630, alt: 'ai7global — products and partnerships for trust' }
   return {
     title,
     description,
