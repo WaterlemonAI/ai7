@@ -1,5 +1,5 @@
 AWSTemplateFormatVersion: '2010-09-09'
-Description: Encrypted DynamoDB storage and least-privilege application policy for AI7Lab website subscribers and scheduled calls.
+Description: Encrypted DynamoDB storage and least-privilege application policy for AI7 website subscribers and scheduled calls.
 
 Parameters:
   Environment:
@@ -52,7 +52,7 @@ Resources:
         SSEEnabled: true
       Tags:
         - Key: Application
-          Value: ai7lab-website
+          Value: ai7-website
         - Key: Environment
           Value: !Ref Environment
         - Key: DataClassification
@@ -105,7 +105,7 @@ Resources:
         Enabled: true
       Tags:
         - Key: Application
-          Value: ai7lab-website
+          Value: ai7-website
         - Key: Environment
           Value: !Ref Environment
         - Key: DataClassification
@@ -114,7 +114,7 @@ Resources:
   WebsiteDataAccessPolicy:
     Type: AWS::IAM::ManagedPolicy
     Properties:
-      Description: Least-privilege write access for the AI7Lab website runtime.
+      Description: Least-privilege write access for the AI7 website runtime.
       PolicyDocument:
         Version: '2012-10-17'
         Statement:
@@ -132,11 +132,11 @@ Outputs:
     Description: AWS region containing the website data tables.
     Value: !Ref AWS::Region
   SubscribersTableName:
-    Description: Set this value as AWS_DYNAMODB_SUBSCRIBERS_TABLE on Render.
+    Description: Set this value as AWS_DYNAMODB_SUBSCRIBERS_TABLE in Amplify.
     Value: !Ref SubscribersTable
   ScheduledCallsTableName:
-    Description: Set this value as AWS_DYNAMODB_BOOKINGS_TABLE on Render.
+    Description: Set this value as AWS_DYNAMODB_BOOKINGS_TABLE in Amplify.
     Value: !Ref ScheduledCallsTable
   WebsiteDataAccessPolicyArn:
-    Description: Attach this policy to the restricted runtime identity used by Render.
+    Description: Attach this policy to the restricted Amplify runtime role.
     Value: !Ref WebsiteDataAccessPolicy
