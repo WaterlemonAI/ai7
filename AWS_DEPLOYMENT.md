@@ -3,7 +3,7 @@
 ## Target
 
 - Account: `271858454098`; deployment identity: `vendoreye-migration-operator` (`vendoreye-iam` CLI profile), assuming the existing `seer-infra-admin` role through the `vendoreye-deploy` profile.
-- Hosting: AWS Amplify server rendering in Mumbai (`ap-south-1`). Production: `https://ai7.amplify.app`. Preview: `https://preview-2zbe--ai7.amplify.app`. The checked-in `amplify.jsonc` builds Next.js 16 with the Amplify adapter.
+- Hosting: AWS Amplify server rendering in Mumbai (`ap-south-1`). Production: `https://www.ai7global.com` (default AWS URL: `https://ai7.amplify.app`). Preview: `https://preview-2zbe--ai7.amplify.app`. The checked-in `amplify.jsonc` builds Next.js 16 with the Amplify adapter.
 - Data: two on-demand DynamoDB tables in Mumbai, provisioned by `infra/aws-data.yaml`. The site and its data use one AWS region.
 - Email: retain the scheduler's existing SMTP provider. Store its credentials as Amplify secrets.
 
@@ -19,6 +19,14 @@ CloudFormation stack `ai7-website-data-india` in `ap-south-1` creates:
 
 The former UAE subscriber and booking tables were scanned before deployment and both contained zero records. They remain in place but are no longer connected to this site.
 
+## Custom domain
+
+- `www.ai7global.com` is attached to the production Amplify environment with manual DNS at GoDaddy. Amplify reports the domain active, ownership verified, and its managed TLS certificate issued.
+- GoDaddy's authoritative nameservers hold the Amplify ownership TXT record, ACM certificate CNAME, and `www` CNAME to `ai7.amplify.app`.
+- GoDaddy forwards the apex `ai7global.com` to `https://www.ai7global.com` with a permanent 301 redirect. Both HTTP and HTTPS redirects were verified against the authoritative forwarding address.
+- Existing Google mail MX, SPF, DKIM, and domain verification records were left in place. Recursive DNS caches can continue to return the old website target until its prior TTL expires.
+- `NEXT_PUBLIC_SITE_URL=https://www.ai7global.com` is set on production. Robots and sitemap use the custom domain.
+
 Production and preview each served the homepage, core pages, preserved article routes, robots.txt and sitemap.xml. A newsletter signup wrote to DynamoDB in both environments; the synthetic records were removed after verification. Scheduler invalid-input validation returned HTTP 400. No invitation email was sent during testing.
 
 ## Deployment sequence
@@ -30,4 +38,4 @@ Production and preview each served the homepage, core pages, preserved article r
 5. Set `SCHEDULER_SMTP_HOST`, `SCHEDULER_SMTP_PORT`, `SCHEDULER_SMTP_SECURE`, `SCHEDULER_SMTP_USER`, `SCHEDULER_SMTP_FROM`, `SCHEDULER_ORGANIZER_EMAIL`, and the `SCHEDULER_RECIPIENT_*` routing addresses. Set `SCHEDULER_SMTP_PASS` as an Amplify secret through a hidden prompt, never in source control or a shell argument.
 6. Deploy preview, verify the homepage and preserved routes, then submit one controlled newsletter signup and confirm its DynamoDB write. Verify scheduler validation without sending an unsolicited invitation. Deploy production after those checks pass.
 
-The generated `amplify.jsonc` was validated locally with `pnpm dlx @aws-amplifygen3/adapter-nextjs@1.0.2`; it produced the full site and both dynamic API routes. The default Amplify production URL is live. A custom domain and DNS cutover have not been configured.
+The generated `amplify.jsonc` was validated locally with `pnpm dlx @aws-amplifygen3/adapter-nextjs@1.0.2`; it produced the full site and both dynamic API routes.
