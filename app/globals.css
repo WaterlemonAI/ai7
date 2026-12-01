@@ -52,29 +52,29 @@
 
 :root {
   color-scheme: light;
-  /* ai7global's neutral system retains blue as a restrained accent. */
-  --ai7-deep: #171717;
-  --ai7-mid: #454545;
+  /* AI7's blue leads the identity while neutral surfaces keep pages readable. */
+  --ai7-deep: #294f8f;
+  --ai7-mid: #426aa7;
   --ai7-sky: #7dbce9;
   --ai7-cyan: #b4dcf3;
   --background: #ffffff;
-  --foreground: #202020;
+  --foreground: #223451;
   --card: #ffffff;
-  --card-foreground: #202020;
+  --card-foreground: #223451;
   --popover: #ffffff;
-  --popover-foreground: #202020;
+  --popover-foreground: #223451;
   --primary: var(--ai7-deep);
   --primary-foreground: #ffffff;
   --secondary: #f7f7f5;
-  --secondary-foreground: #202020;
+  --secondary-foreground: #223451;
   --muted: #f7f7f5;
   --muted-foreground: #626262;
   --accent: #f2f8fc;
   --accent-foreground: var(--ai7-deep);
   --success: #16a34a;
   --destructive: #dc2626;
-  --border: #e2e2df;
-  --input: #d6d6d2;
+  --border: #dce5f1;
+  --input: #cbd9eb;
   --ring: var(--ai7-deep);
   --chart-1: var(--ai7-deep);
   --chart-2: var(--ai7-mid);
@@ -389,7 +389,7 @@
 .site-page-header { background: radial-gradient(ellipse at 50% 22%, #f5f9fd 0%, #fff 62%); }
 .site-page-hero { background: radial-gradient(ellipse at 50% 18%, #f5f9fd 0%, #fff 65%); }
 .rehaul-page h1 em.text-primary { color: #7dbce9; background: linear-gradient(90deg,#469bd7,#86c6ed); background-clip: text; -webkit-text-fill-color: transparent; font-style: normal; }
-.rehaul-page .bg-primary.text-white { background: #171717; }
+.rehaul-page .bg-primary.text-white { background: var(--ai7-deep); }
 .rehaul-page .bg-primary.text-white a.bg-white,
 .rehaul-page .bg-primary.text-white button.bg-white { border-radius: 999px; }
 .rehaul-page article.rounded-2xl,

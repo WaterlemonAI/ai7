@@ -3,7 +3,8 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
-import { Menu, X, ArrowUpRight, Globe2 } from 'lucide-react'
+import { Menu, X, ArrowUpRight } from 'lucide-react'
+import { AnimatedLogo } from './animated-logo'
 import { nav } from '@/lib/site'
 import { cn } from '@/lib/utils'
 import { SchedulerTrigger } from './scheduler'
@@ -20,9 +21,8 @@ export function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-[#ededeb] bg-white/95 backdrop-blur-xl">
       <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-6">
-        <Link href="/" className="flex items-center gap-2.5 text-[20px] font-bold tracking-[-.045em] text-[#111]" aria-label="ai7global home">
-          <span className="grid h-[34px] w-[34px] place-items-center rounded-full bg-[#111] text-white"><Globe2 className="h-[19px] w-[19px]" strokeWidth={1.8} aria-hidden="true" /></span>
-          <span>ai7global</span>
+        <Link href="/" className="flex items-center" aria-label="ai7global home">
+          <AnimatedLogo priority />
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex" aria-label="Primary">
@@ -30,7 +30,7 @@ export function Navbar() {
             <Link
               key={item.href}
               href={item.href}
-              className="text-[13px] font-medium text-[#444] transition-colors hover:text-[#111] aria-[current=page]:text-[#111] aria-[current=page]:underline aria-[current=page]:underline-offset-8"
+              className="text-[13px] font-medium text-[#444] transition-colors hover:text-[#294f8f] aria-[current=page]:text-[#294f8f] aria-[current=page]:underline aria-[current=page]:underline-offset-8"
               aria-current={pathname === item.href || (item.href !== '/' && pathname.startsWith(`${item.href}/`)) ? 'page' : undefined}
             >
               {item.label}
@@ -40,7 +40,7 @@ export function Navbar() {
 
         <div className="hidden md:block">
           <SchedulerTrigger
-            className="inline-flex min-h-11 items-center gap-3 rounded-full bg-[#111] px-5 py-2 text-[13px] font-medium text-white transition-colors hover:bg-[#333]"
+            className="inline-flex min-h-11 items-center gap-3 rounded-full bg-[#294f8f] px-5 py-2 text-[13px] font-medium text-white transition-colors hover:bg-[#1f3e72]"
           >
             Talk to our team
             <ArrowUpRight className="h-4 w-4" />
@@ -48,7 +48,7 @@ export function Navbar() {
         </div>
 
         <button
-          className="inline-flex h-11 min-w-11 items-center justify-center gap-2 rounded-full text-[#111] transition-colors hover:bg-[#f7f7f5] md:hidden"
+          className="inline-flex h-11 min-w-11 items-center justify-center gap-2 rounded-full text-[#294f8f] transition-colors hover:bg-[#f7f7f5] md:hidden"
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? 'Close menu' : 'Open menu'}
           aria-expanded={open}
@@ -78,7 +78,7 @@ export function Navbar() {
           ))}
           <SchedulerTrigger
             onOpen={() => setOpen(false)}
-            className="mt-2 inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#111] px-4 py-2.5 text-sm font-medium text-white"
+            className="mt-2 inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#294f8f] px-4 py-2.5 text-sm font-medium text-white"
           >
             Talk to our team
             <ArrowUpRight className="h-4 w-4" />

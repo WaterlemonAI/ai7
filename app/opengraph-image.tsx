@@ -6,7 +6,7 @@ export const contentType = 'image/png'
 
 export default function Image() {
   return new ImageResponse(
-    <div style={{ width: '100%', height: '100%', display: 'flex', position: 'relative', overflow: 'hidden', background: '#fff', color: '#171717', padding: '70px', fontFamily: 'Arial, sans-serif' }}>
+    <div style={{ width: '100%', height: '100%', display: 'flex', position: 'relative', overflow: 'hidden', background: '#fff', color: '#294f8f', padding: '70px', fontFamily: 'Arial, sans-serif' }}>
       <div style={{ position: 'absolute', width: 760, height: 760, borderRadius: 760, right: -230, top: -300, background: 'radial-gradient(circle at 40% 45%, #b4dcf355, #f5f9fd 48%, transparent 70%)' }} />
       <div style={{ position: 'relative', display: 'flex', width: '100%', flexDirection: 'column', justifyContent: 'space-between' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}><span style={{ fontSize: 32, fontWeight: 700, letterSpacing: -1 }}>ai7global</span><span style={{ fontSize: 18, letterSpacing: 4, color: '#777' }}>DUBAI · UAE</span></div>

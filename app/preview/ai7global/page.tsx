@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { AnimatedLogo } from '@/components/animated-logo'
 import {
   ArrowRight,
   ArrowUpRight,
@@ -23,8 +24,7 @@ export default function Ai7GlobalPreview() {
       <header className="ag-header">
         <div className="ag-container ag-header-inner">
           <a className="ag-brand" href="#top" aria-label="ai7global home">
-            <span className="ag-brand-mark"><Globe2 size={19} strokeWidth={1.8} aria-hidden="true" /></span>
-            <span>ai7global</span>
+            <AnimatedLogo priority />
           </a>
           <nav className="ag-desktop-nav" aria-label="Main navigation">
             <a href="#platforms">Platforms</a>
@@ -182,7 +182,7 @@ export default function Ai7GlobalPreview() {
 
       <footer className="ag-footer">
         <div className="ag-container ag-footer-main">
-          <div><a className="ag-brand" href="#top"><span className="ag-brand-mark"><Globe2 size={19} aria-hidden="true" /></span><span>ai7global</span></a><p>Products and partnerships for trust.</p></div>
+          <div><a className="ag-brand" href="#top" aria-label="ai7global home"><AnimatedLogo /></a><p>Products and partnerships for trust.</p></div>
           <nav aria-label="Footer navigation"><a href="/products">All platforms</a><a href="/partners">Partnerships</a><a href="/enterprise-ai">Enterprise</a><a href="/technology">Technology</a><a href="/insights">Insights</a><a href="/vision">Company</a><a href="/ai7lab">AI7</a><a href={contactHref}>Contact</a></nav>
         </div>
         <div className="ag-container ag-footer-bottom"><span>© {new Date().getFullYear()} ai7global</span><span>Built by AI7 · Dubai</span><a href="mailto:contact@ai7global.com">contact@ai7global.com</a></div>
