@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import { AnimatedLogo } from '@/components/animated-logo'
 import { NewsletterTrigger } from '@/components/newsletter-popup'
-import { SchedulerTrigger } from '@/components/scheduler'
 import {
   ArrowRight,
   ArrowUpRight,
@@ -33,7 +32,7 @@ export default function AI7Home() {
             <a href="#enterprise">Enterprise</a>
             <a href="/insights">Insights</a>
           </nav>
-          <SchedulerTrigger className="ag-header-cta">Talk to our team <ArrowUpRight size={15} aria-hidden="true" /></SchedulerTrigger>
+          <a className="ag-header-cta" href="/contact/product">Talk to our team <ArrowUpRight size={15} aria-hidden="true" /></a>
           <details className="ag-mobile-menu">
             <summary aria-label="Open navigation"><Menu size={22} aria-hidden="true" /></summary>
             <nav aria-label="Mobile navigation">
@@ -41,7 +40,7 @@ export default function AI7Home() {
               <a href="#partnerships">Partnerships</a>
               <a href="#enterprise">Enterprise</a>
               <a href="/insights">Insights</a>
-              <SchedulerTrigger>Talk to our team</SchedulerTrigger>
+              <a href="/contact/product">Talk to our team</a>
             </nav>
           </details>
         </div>
@@ -80,8 +79,8 @@ export default function AI7Home() {
           <div className="ag-container">
             <div className="ag-section-head">
               <p className="ag-eyebrow">OUR PLATFORMS</p>
-              <h2 id="platforms-title">Two products. Two ways to put trust to work.</h2>
-              <p>KYCProbe is delivered through APIs. Vendoreye is a complete SaaS workspace. Each has its own identity, audience and operating model.</p>
+              <h2 id="platforms-title">One portfolio, connected by verification.</h2>
+              <p>KYCProbe provides verification. Vendoreye applies it to procurement. <a href="https://taed.dev" target="_blank" rel="noopener noreferrer">taed.dev</a> is available through KYCProbe.</p>
             </div>
 
             <div className="ag-platform-grid">
@@ -94,7 +93,7 @@ export default function AI7Home() {
                 <p className="ag-card-proof"><CheckCircle2 size={17} aria-hidden="true" /> In production within Vendoreye’s supplier verification journey.</p>
                 <div className="ag-card-links">
                   <a className="ag-card-main-link" href="https://kycprobe.com" target="_blank" rel="noopener noreferrer">Explore KYCProbe <ArrowUpRight size={17} aria-hidden="true" /></a>
-                  <a href="https://app.kycprobe.com" target="_blank" rel="noopener noreferrer">API platform <ArrowUpRight size={15} aria-hidden="true" /></a>
+                  <a href="/contact/product">Speak to product team <ArrowUpRight size={15} aria-hidden="true" /></a>
                 </div>
               </article>
 
@@ -107,7 +106,7 @@ export default function AI7Home() {
                 <p className="ag-card-proof"><CheckCircle2 size={17} aria-hidden="true" /> Public vendor discovery and tender opportunities are live on the platform.</p>
                 <div className="ag-card-links">
                   <a className="ag-card-main-link" href="https://www.vendoreye.ae" target="_blank" rel="noopener noreferrer">Explore Vendoreye <ArrowUpRight size={17} aria-hidden="true" /></a>
-                  <a href="https://www.vendoreye.ae/tenders" target="_blank" rel="noopener noreferrer">View live tenders <ArrowUpRight size={15} aria-hidden="true" /></a>
+                  <a href="/contact/product">Speak to product team <ArrowUpRight size={15} aria-hidden="true" /></a>
                 </div>
               </article>
             </div>
@@ -128,7 +127,7 @@ export default function AI7Home() {
                 <span><b>02</b> Add checks that fit the use case</span>
                 <span><b>03</b> Keep decisions clear for reviewers</span>
               </div>
-              <SchedulerTrigger interest="Partnership" className="ag-button ag-button-light">Discuss a partnership <ArrowUpRight size={17} aria-hidden="true" /></SchedulerTrigger>
+              <a href="/contact/partner" className="ag-button ag-button-light">Discuss a partnership <ArrowUpRight size={17} aria-hidden="true" /></a>
             </div>
           </div>
         </section>
@@ -145,6 +144,7 @@ export default function AI7Home() {
               <article><span className="ag-cap-icon"><Database size={21} aria-hidden="true" /></span><h3>Data migration</h3><p>Move regulated records and workflows from legacy systems into a modern operating environment.</p></article>
               <article><span className="ag-cap-icon"><Code2 size={21} aria-hidden="true" /></span><h3>Regulatory software</h3><p>Purpose-built systems for document review, evidence handling and controlled decisions.</p></article>
             </div>
+            <a className="ag-enterprise-link" href="/contact/enterprise">Discuss an enterprise project <ArrowUpRight size={17} aria-hidden="true" /></a>
           </div>
         </section>
 
@@ -175,8 +175,8 @@ export default function AI7Home() {
 
         <section className="ag-final" aria-labelledby="final-title">
           <div className="ag-container ag-final-inner">
-            <div><p className="ag-eyebrow ag-eyebrow-light">LET’S TALK</p><h2 id="final-title">Building a trust product or buying one?</h2><p>Tell us what you need to verify, govern or connect. We’ll route the conversation to the right product or team.</p></div>
-            <SchedulerTrigger className="ag-button ag-button-light">Schedule a meeting <ArrowUpRight size={18} aria-hidden="true" /></SchedulerTrigger>
+            <div><p className="ag-eyebrow ag-eyebrow-light">LET’S TALK</p><h2 id="final-title">Start with the right team.</h2><p>Choose the conversation that matches your work.</p></div>
+            <div className="ag-final-routes"><a className="ag-button ag-button-light" href="/contact/product">Buy a product <ArrowUpRight size={17} aria-hidden="true" /></a><a className="ag-button ag-button-light" href="/contact/partner">Become a partner <ArrowUpRight size={17} aria-hidden="true" /></a><a className="ag-button ag-button-light" href="/contact/enterprise">Enterprise enquiry <ArrowUpRight size={17} aria-hidden="true" /></a></div>
           </div>
         </section>
       </div>

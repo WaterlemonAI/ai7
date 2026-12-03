@@ -9,6 +9,7 @@ type BookingRecord = {
   phone: string
   organisation: string
   interest: string
+  route: 'product' | 'partner' | 'enterprise' | 'general'
   language: string
   notes: string
   attendees: string[]
