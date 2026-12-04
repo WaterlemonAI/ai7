@@ -62,7 +62,7 @@ export default function AI7Home() {
               <div className="ag-hero-panel-top"><span>THE PORTFOLIO</span><span>01 / 02</span></div>
               <a className="ag-hero-product" href="#kycprobe">
                 <div className="ag-hero-product-line"><span className="ag-product-kind">API PLATFORM</span><ArrowUpRight size={17} aria-hidden="true" /></div>
-                <span className="ag-kyc-brand"><Image src="/brands/kycprobe-logo-dark.png" alt="KYCProbe" width={849} height={310} className="ag-logo ag-logo-kyc" priority /><span className="ag-kyc-brand-by">by AI7</span></span>
+                <span className="ag-kyc-brand"><Image src="/brands/kycprobe-logo-2026-dark.png" alt="KYCProbe" width={2076} height={757} className="ag-logo ag-logo-kyc" priority /></span>
                 <p><strong>100K</strong> checks monthly across its API platform.</p>
               </a>
               <a className="ag-hero-product" href="#vendoreye">
@@ -86,7 +86,7 @@ export default function AI7Home() {
             <div className="ag-platform-grid">
               <article className="ag-platform-card ag-kyc-card" id="kycprobe" aria-labelledby="kyc-title">
                 <div className="ag-card-top"><span>01 / VERIFICATION INFRASTRUCTURE</span><span className="ag-type">API PLATFORM</span></div>
-                <div className="ag-card-logo"><span className="ag-kyc-brand"><Image src="/brands/kycprobe-logo-dark.png" alt="KYCProbe" width={849} height={310} className="ag-logo ag-logo-kyc" /><span className="ag-kyc-brand-by">by AI7</span></span></div>
+                <div className="ag-card-logo"><span className="ag-kyc-brand"><Image src="/brands/kycprobe-logo-2026-dark.png" alt="KYCProbe" width={2076} height={757} className="ag-logo ag-logo-kyc" /></span></div>
                 <h3 id="kyc-title">Verification built into your product.</h3>
                 <p className="ag-card-lead">KYCProbe is an API platform for onboarding, identity and business checks, financial crime screening, document intelligence and ongoing monitoring. Trust providers and regulated teams can compose the checks their own journeys require.</p>
                 <div className="ag-metric-proof ag-kyc-proof"><strong>100K</strong><span>checks monthly<br />on KYCProbe</span><ArrowUpRight size={21} aria-hidden="true" /></div>
