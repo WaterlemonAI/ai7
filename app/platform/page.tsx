@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo"
 export const metadata: Metadata = pageMetadata({
   title: "Platform",
   description:
-    "Explore how AI7Lab assembles customer-controlled AI environments across infrastructure, data, models, applications, governance, and operations.",
+    "Explore how AI7 assembles customer-controlled AI environments across infrastructure, data, models, applications, governance, and operations.",
   path: "/platform",
   keywords: ['enterprise AI platform', 'multimodal AI platform', 'AI governance infrastructure', 'AI APIs UAE'],
 })

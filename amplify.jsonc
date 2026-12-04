@@ -1,0 +1,14 @@
+{
+  "name": "ai7",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "pnpm install --frozen-lockfile",
+    "build": "pnpm dlx @aws-amplifygen3/adapter-nextjs@1.0.2",
+    "output_directory": ".amplify"
+  }
+  // Backend config (disabled for this --type; enable with `aws amplifygen3 local init --type fullstack`):
+  // "backend": {}
+}

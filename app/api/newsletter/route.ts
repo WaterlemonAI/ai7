@@ -17,7 +17,8 @@ export async function POST(request: Request) {
     if (!topics.length) return NextResponse.json({ error: 'Select at least one newsletter topic.' }, { status: 400 })
     await upsertSubscriber(email, topics)
     return NextResponse.json({ ok: true })
-  } catch {
+  } catch (error) {
+    console.error('Newsletter subscription failed:', error instanceof Error ? `${error.name}: ${error.message}` : 'Unknown error')
     return NextResponse.json({ error: 'Subscription is temporarily unavailable. Please try again.' }, { status: 500 })
   }
 }

@@ -23,10 +23,10 @@ export function HeroEcosystem() {
         const angle = i * Math.PI * 2 / 10 - Math.PI / 2
         return <line key={name} x1="300" y1="300" x2={300+Math.cos(angle)*215} y2={300+Math.sin(angle)*215} data-selected={active && [0,1,3,4,6].includes(i)} />
       })}<circle className={s.networkPulse} cx="300" cy="300" r="215" /></svg>
-      <div className={s.core}><span>FOCUSED AT THE CENTER</span><strong>AI7Lab</strong><p>{active ? 'A team around\nyour enterprise problem' : 'Research. Build.\nDeploy. Scale.'}</p></div>
+      <div className={s.core}><span>FOCUSED AT THE CENTER</span><strong>AI7</strong><p>{active ? 'A team around\nyour enterprise problem' : 'Research. Build.\nDeploy. Scale.'}</p></div>
       {ecosystemNodes.map((name,i)=>{const angle=i*Math.PI*2/10-Math.PI/2;return <span className={s.ecosystemNode} key={name} data-selected={active && [0,1,3,4,6].includes(i)} style={{'--x':`${50+Math.cos(angle)*35.8}%`,'--y':`${50+Math.sin(angle)*35.8}%`} as CSSProperties}>{name}</span>})}
     </div>
-    <div className={s.mobileNetwork}><div className={s.mobileCore}>AI7Lab core</div><p>Research + architecture + strategy</p><span>↓</span><div>Technology + delivery partners</div><p>Compute · software · FDEs · security · AI engineers</p><span>↓</span><div>GTM partners + enterprises + products</div></div>
+    <div className={s.mobileNetwork}><div className={s.mobileCore}>AI7 core</div><p>Research + architecture + strategy</p><span>↓</span><div>Technology + delivery partners</div><p>Compute · software · FDEs · security · AI engineers</p><span>↓</span><div>GTM partners + enterprises + products</div></div>
     <button className={s.assembleButton} type="button" aria-pressed={active} onClick={()=>setActive(!active)}>{active ? 'Return to the ecosystem' : 'Assemble around an enterprise problem'} <span>↗</span></button>
     <p className={s.assemblyResult} aria-live="polite">{active ? 'Research + FDEs + compute + security + domain expertise → solution → production → evidence ↺' : 'The core connects specialist capability around each enterprise outcome.'}</p>
   </LivingDiagram>
@@ -37,7 +37,7 @@ export function PartnerRings() {
     <div className={s.customerRing}><span className={s.ringLabel}>CUSTOMERS & ENTERPRISE PROGRAMS</span>
       <div className={s.marketRing}><span className={s.ringLabel}>GTM & MARKET PARTNERS</span><p>Enterprise access · industry expertise · regional relationships</p>
         <div className={s.deliveryRing}><span className={s.ringLabel}>TECHNOLOGY & DELIVERY PARTNERS</span><p>AI · ML · data · backend · frontend · cloud · security · DevOps / MLOps</p>
-          <div className={s.coreRing}><span className={s.ringLabel}>AI7LAB CORE</span><p>Product · AI Research · architecture<br />strategy · enterprise GTM · governance</p></div>
+          <div className={s.coreRing}><span className={s.ringLabel}>AI7 CORE</span><p>Product · AI Research · architecture<br />strategy · enterprise GTM · governance</p></div>
           <strong>Access to 130+ qualified AI engineers & developers across the ecosystem</strong>
         </div>
       </div>
@@ -64,7 +64,7 @@ export function ConnectionGap() {
   return <div className={s.gapDiagram} data-connected={connected}>
     <div className={s.islands}>{['Business','Research','Engineering','Infrastructure','Governance'].map(name=><span key={name}>{name}</span>)}</div>
     <div className={s.connectionBus} aria-hidden="true" />
-    <div className={s.orchestration}><strong>{connected ? 'AI7Lab / shared orchestration' : 'Separate priorities. Separate projects.'}</strong><p>{connected ? 'A coordinated architecture around the enterprise outcome.' : 'Useful expertise, without a shared route into production.'}</p></div>
+    <div className={s.orchestration}><strong>{connected ? 'AI7 / shared orchestration' : 'Separate priorities. Separate projects.'}</strong><p>{connected ? 'A coordinated architecture around the enterprise outcome.' : 'Useful expertise, without a shared route into production.'}</p></div>
     <button onClick={()=>setConnected(!connected)} aria-pressed={connected}>{connected?'View the disconnected model':'Connect the disciplines'} ↗</button>
   </div>
 }

@@ -4,7 +4,7 @@ import { pageMetadata } from '@/lib/seo'
 import { siteUrl } from '@/lib/site'
 import { SchedulerTrigger } from '@/components/scheduler'
 
-export const metadata: Metadata = pageMetadata({ title:'Enterprise AI Solutions',description:'AI7Lab works with leading organisations to frame, prove, integrate and operate AI systems that reduce cost and improve efficiency.',path:'/enterprise-ai',keywords:['enterprise AI Dubai','AI automation UAE','agentic AI consulting','AI implementation'] })
+export const metadata: Metadata = pageMetadata({ title:'Enterprise AI Solutions',description:'AI7 works with leading organisations to frame, prove, integrate and operate AI systems that reduce cost and improve efficiency.',path:'/enterprise-ai',keywords:['enterprise AI Dubai','AI automation UAE','agentic AI consulting','AI implementation'] })
 
 const stages = [
   ['01','Frame','Define the operational problem, accountable owner, constraints and measurable baseline.'],
@@ -14,7 +14,7 @@ const stages = [
 ]
 
 export default function EnterpriseAIPage(){
-  const schema={'@context':'https://schema.org','@type':'Service',name:'AI7Lab Enterprise AI',provider:{'@id':`${siteUrl}/#organization`},areaServed:['AE','GCC'],description:'Problem-to-production agentic AI delivery for leading organisations.'}
+  const schema={'@context':'https://schema.org','@type':'Service',name:'AI7 Enterprise AI',provider:{'@id':`${siteUrl}/#organization`},areaServed:['AE','GCC'],description:'Problem-to-production agentic AI delivery for leading organisations.'}
   return <div className="rehaul-page"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/><PageHero eyebrow="Enterprise AI" title={<>Start with the problem.<br/><em className="font-medium text-primary">Build for the outcome.</em></>} description="We work with leading organisations to adopt AI where it can solve a real business problem, reduce cost, improve efficiency, or create new operational capability."/>
   <section className="mx-auto max-w-7xl px-5 pb-28 sm:px-6"><ol className="grid border-l border-t border-border sm:grid-cols-2 lg:grid-cols-4">{stages.map(([n,t,c])=><li key={n} className="min-h-80 border-b border-r border-border p-7"><span className="font-mono text-[10px] text-primary">{n}</span><h2 className="mt-24 font-serif text-3xl font-medium">{t}</h2><p className="mt-5 text-sm leading-6 text-muted-foreground">{c}</p></li>)}</ol></section>
   <section className="bg-primary text-white"><div className="mx-auto max-w-7xl px-5 py-24 sm:px-6"><SectionHeading eyebrow="Built to operate" title="AI is valuable when the workflow gets better." copy="The engagement stays anchored to an operational baseline and an accountable owner—not a disconnected demonstration."/><div className="mt-14 grid border-l border-t border-white/25 sm:grid-cols-2 lg:grid-cols-4">{['Measurable baseline','Representative data','Human authority','Production observability'].map((x,i)=><div key={x} className="min-h-48 border-b border-r border-white/25 p-7"><span className="font-mono text-[9px]">0{i+1}</span><b className="mt-20 block font-serif text-2xl font-medium">{x}</b></div>)}</div></div></section>

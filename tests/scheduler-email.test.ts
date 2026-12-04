@@ -17,9 +17,9 @@ const booking = {
 }
 
 const settings = {
-  from: 'AI7Lab <meetings@ai7lab.net>',
-  organizerEmail: 'meetings@ai7lab.net',
-  internalRecipient: 'rolefield@ai7lab.net',
+  from: 'AI7 <meetings@ai7global.com>',
+  organizerEmail: 'meetings@ai7global.com',
+  internalRecipient: 'rolefield@ai7global.com',
   uid: 'test-booking',
   createdAt: new Date('2026-10-13T08:00:00.000Z'),
 }
@@ -30,7 +30,7 @@ test('builds exactly two branded, escaped messages', () => {
   assert.match(String(messages[0].subject), /^Thank you, Arbaz/)
   assert.match(String(messages[1].subject), /^Calendar invite:/)
   assert.match(String(messages[0].html), /#004aad/)
-  assert.match(String(messages[0].html), /ai7lab-logo\.png/)
+  assert.match(String(messages[0].html), /ai7global-icon\.png/)
   assert.match(String(messages[0].html), /Arbaz &lt;Test&gt;/)
   assert.doesNotMatch(String(messages[0].html), /Arbaz <Test>/)
   assert.match(String(messages[1].html), /support, calling and call-centre operations/)
@@ -47,17 +47,17 @@ test('calendar attachment contains valid event fields and captured context', () 
   const [, invite] = buildBookingMessages(booking, settings)
   const event = invite.icalEvent as { method: string; filename: string; content: string }
   assert.equal(event.method, 'REQUEST')
-  assert.equal(event.filename, 'ai7lab-conversation.ics')
+  assert.equal(event.filename, 'ai7-conversation.ics')
   assert.match(event.content, /BEGIN:VCALENDAR/)
-  assert.match(event.content, /UID:test-booking@ai7lab\.net/)
+  assert.match(event.content, /UID:test-booking@ai7global\.com/)
   assert.match(event.content, /DTSTART:20261020T050000Z/)
   assert.match(event.content, /Phone: \+971 50 123 4567/)
-  assert.match(event.content, /ATTENDEE;CN=rolefield@ai7lab\.net/)
+  assert.match(event.content, /ATTENDEE;CN=rolefield@ai7global\.com/)
 })
 
 test('routes product interests and sends thank-you before invitation', async () => {
-  assert.equal(recipientFor('Vendoreye', { SCHEDULER_RECIPIENT_VENDOREYE: 'vendor@ai7lab.net' }), 'vendor@ai7lab.net')
-  assert.equal(recipientFor('Unknown', { SCHEDULER_RECIPIENT_DEFAULT: 'general@ai7lab.net' }), 'general@ai7lab.net')
+  assert.equal(recipientFor('Vendoreye', { SCHEDULER_RECIPIENT_VENDOREYE: 'vendor@ai7global.com' }), 'vendor@ai7global.com')
+  assert.equal(recipientFor('Unknown', { SCHEDULER_RECIPIENT_DEFAULT: 'general@ai7global.com' }), 'general@ai7global.com')
   const sent: SendMailOptions[] = []
   const fakeTransport = { async sendMail(message: SendMailOptions) { sent.push(message); return { messageId: String(sent.length) } } }
   await sendBookingEmails(fakeTransport, buildBookingMessages(booking, settings))

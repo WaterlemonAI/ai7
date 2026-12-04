@@ -9,7 +9,7 @@ import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Careers',
-  description: 'Join AI7Lab in Dubai to help bring sovereign AI from research and architecture into enterprise delivery. Explore current commercial and partnership roles.',
+  description: 'Join AI7 in Dubai to help bring sovereign AI from research and architecture into enterprise delivery. Explore current commercial and partnership roles.',
   path: '/careers',
   keywords: ['AI jobs UAE', 'AI careers Dubai', 'enterprise software sales jobs UAE', 'technology partnerships jobs UAE'],
 })
@@ -26,7 +26,7 @@ export default function CareersPage() {
       <section className="border-b border-border">
         <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
           <Reveal className="grid gap-8 md:grid-cols-[0.75fr_1.25fr]">
-            <p className="font-mono text-sm uppercase tracking-[0.2em] text-primary">Why AI7Lab</p>
+            <p className="font-mono text-sm uppercase tracking-[0.2em] text-primary">Why AI7</p>
             <div>
               <h2 className="text-balance text-3xl font-semibold tracking-tight md:text-4xl">Less hierarchy. More signal.</h2>
               <p className="mt-5 text-pretty text-lg leading-relaxed text-muted-foreground">

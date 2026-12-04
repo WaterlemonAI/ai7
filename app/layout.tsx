@@ -32,12 +32,12 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'AI7Lab — Agentic AI Products Built for Real Work',
-    template: '%s | AI7Lab',
+    default: 'AI7 — Products and partnerships for trust',
+    template: '%s | AI7',
   },
   description: defaultDescription,
   keywords: [
-    'AI7Lab',
+    'AI7',
     'AI research lab',
     'enterprise AI',
     'agentic AI products',
@@ -49,26 +49,26 @@ export const metadata: Metadata = {
     'rolefield.ai',
   ],
   generator: 'Next.js',
-  applicationName: 'AI7Lab',
-  creator: 'AI7Lab',
-  publisher: 'AI7Lab',
+  applicationName: 'AI7',
+  creator: 'AI7',
+  publisher: 'AI7',
   category: 'technology',
   referrer: 'origin-when-cross-origin',
   robots: process.env.NEXT_PUBLIC_DEPLOY_ENV === 'staging'
     ? { index: false, follow: false, nocache: true }
     : { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
   openGraph: {
-    title: 'AI7Lab — Agentic AI Products Built for Real Work',
+    title: 'AI7 — Products and partnerships for trust',
     description: defaultDescription,
     url: siteUrl,
-    siteName: 'AI7Lab',
+    siteName: 'AI7',
     locale: 'en_AE',
     type: 'website',
   },
   icons: {
-    icon: [{ url: '/favicon-ai7lab.png', type: 'image/png' }],
-    shortcut: '/favicon-ai7lab.png',
-    apple: '/favicon-ai7lab.png',
+    icon: [{ url: '/ai7global-icon.svg', type: 'image/svg+xml' }],
+    shortcut: '/ai7global-icon.svg',
+    apple: '/ai7global-icon.png',
   },
   manifest: '/manifest.webmanifest',
   alternates: { canonical: '/' },
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#ffffff',
+  themeColor: '#294f8f',
   width: 'device-width',
   initialScale: 1,
   minimumScale: 1,
@@ -94,14 +94,15 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': `${siteUrl}/#organization`,
-    name: 'AI7Lab',
+    name: 'AI7',
+    legalName: 'AI7 Technologies DWC-LLC',
     url: siteUrl,
-    logo: { '@type': 'ImageObject', url: `${siteUrl}/ai7lab-logo.png`, width: 600, height: 315 },
+    logo: { '@type': 'ImageObject', url: `${siteUrl}/ai7global-icon.png`, width: 64, height: 64 },
     sameAs: [linkedInUrl],
     address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' },
-    contactPoint: { '@type': 'ContactPoint', email: 'contact@ai7lab.net', contactType: 'business inquiries', areaServed: 'AE', availableLanguage: ['English', 'Arabic'] },
+    contactPoint: { '@type': 'ContactPoint', email: 'contact@ai7global.com', contactType: 'business inquiries', areaServed: 'AE', availableLanguage: ['English', 'Arabic'] },
   }
-  const website = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${siteUrl}/#website`, url: siteUrl, name: 'AI7Lab', description: defaultDescription, publisher: { '@id': `${siteUrl}/#organization` }, inLanguage: 'en' }
+  const website = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${siteUrl}/#website`, url: siteUrl, name: 'AI7', description: defaultDescription, publisher: { '@id': `${siteUrl}/#organization` }, inLanguage: 'en' }
 
   return (
     <html
@@ -109,8 +110,8 @@ export default function RootLayout({
       className={`${inter.variable} ${ibmPlexSans.variable} ${jetbrainsMono.variable} bg-background`}
     >
       <head>
-        <link rel="alternate" type="text/plain" href="/llms.txt" title="AI7Lab LLM index" />
-        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI7Lab full LLM context" />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="AI7 LLM index" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI7 full LLM context" />
       </head>
       <body className="font-sans antialiased">
         <Script
