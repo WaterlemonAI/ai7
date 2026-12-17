@@ -20,6 +20,7 @@ export async function POST(request: Request) {
     const normalizedPhone = phone.replace(/[\s().-]/g, '')
     const organisation = String(body.organisation || '').trim()
     const interest = String(body.interest || 'General business problem').trim()
+    const route = ['product', 'partner', 'enterprise'].includes(body.route) ? body.route as 'product' | 'partner' | 'enterprise' : 'general'
     const date = String(body.date || '')
     const time = String(body.time || '')
     const language = String(body.language || 'English').trim()
@@ -48,7 +49,7 @@ export async function POST(request: Request) {
     const bookingId = randomUUID()
     const endsAt = new Date(startsAt.getTime() + 30 * 60000)
     const booking = { name, email, phone, organisation, interest, language, notes, attendees, startsAt, endsAt }
-    await createBookingRecord({ bookingId, ...booking, startsAt: startsAt.toISOString(), endsAt: endsAt.toISOString(), timezone })
+    await createBookingRecord({ bookingId, ...booking, route, startsAt: startsAt.toISOString(), endsAt: endsAt.toISOString(), timezone })
     const messages = buildBookingMessages(booking, { from, organizerEmail, internalRecipient, uid: bookingId })
     try {
       const results = await sendBookingEmails(transporter, messages)
@@ -59,7 +60,8 @@ export async function POST(request: Request) {
       throw error
     }
     return NextResponse.json({ ok: true, bookingId })
-  } catch {
-    return NextResponse.json({ error: 'The meeting could not be booked. Please try again or email contact@ai7lab.net.' }, { status: 500 })
+  } catch (error) {
+    console.error('Meeting booking failed:', error instanceof Error ? `${error.name}: ${error.message}` : 'Unknown error')
+    return NextResponse.json({ error: 'The meeting could not be booked. Please try again or email contact@ai7global.com.' }, { status: 500 })
   }
 }

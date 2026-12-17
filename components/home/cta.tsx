@@ -12,7 +12,7 @@ export function CTA() {
             Ready for the AI-native future? Let&apos;s build it together.
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-pretty leading-relaxed text-muted-foreground">
-            Talk to our founding team about partnerships, investment, or deploying AI7Lab products in
+            Talk to our founding team about partnerships, investment, or deploying AI7 products in
             your enterprise.
           </p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">

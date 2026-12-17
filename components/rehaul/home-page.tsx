@@ -18,7 +18,7 @@ export function RehaulHomePage() {
         <div>
           <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.16em]"><span className="h-0.5 w-7 bg-primary" /> Agentic AI · built for real work</p>
           <h1 className="mt-7 font-serif text-6xl font-medium leading-[.91] tracking-[-.06em] sm:text-7xl lg:text-[6.5rem]">AI products built to <em className="font-medium text-primary">do the work.</em></h1>
-          <p className="mt-8 max-w-2xl text-lg leading-8 text-muted-foreground">AI7Lab builds and scales agentic AI products, then applies the same product discipline to help leading organisations reduce cost, improve efficiency, and create new operational capability.</p>
+          <p className="mt-8 max-w-2xl text-lg leading-8 text-muted-foreground">AI7 builds and scales agentic AI products, then applies the same product discipline to help leading organisations reduce cost, improve efficiency, and create new operational capability.</p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <SchedulerTrigger className="rehaul-button">Discuss a problem <span>↗</span></SchedulerTrigger>
             <Link href="/products" className="rehaul-button rehaul-button--quiet">Explore our products</Link>

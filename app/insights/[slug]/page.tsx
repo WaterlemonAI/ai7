@@ -7,6 +7,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Clock3 } from 'lucid
 import { blogPosts, blogProducts, getBlogHero, getBlogPost, getRelatedPosts } from '@/lib/blogs'
 import { siteUrl } from '@/lib/site'
 import { vendorEyeResourcesByInsight } from '@/lib/external-resources'
+import { insightKycProbeLinks } from '@/lib/kycprobe-contextual-links'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -24,10 +25,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description,
-    keywords: [post.primaryKeyword, `${post.industry} AI`, blogProducts[post.product].name, 'enterprise AI', 'AI7Lab'].map(canonicalBrandText),
-    authors: [{ name: 'AI7Lab Research & Product Team', url: siteUrl }],
+    keywords: [post.primaryKeyword, `${post.industry} AI`, blogProducts[post.product].name, 'enterprise AI', 'AI7'].map(canonicalBrandText),
+    authors: [{ name: 'AI7 Research & Product Team', url: siteUrl }],
     alternates: { canonical: `/insights/${slug}` },
-    openGraph: { title, description, url: `/insights/${slug}`, siteName: 'AI7Lab', locale: 'en_AE', type: 'article', publishedTime: post.publishedAt, modifiedTime: post.publishedAt, section: post.industry, tags: [post.primaryKeyword, post.industry, blogProducts[post.product].name].map(canonicalBrandText), authors: ['AI7Lab'], images: [{ url: image, width: 1200, height: 630, alt: title }] },
+    openGraph: { title, description, url: `/insights/${slug}`, siteName: 'AI7', locale: 'en_AE', type: 'article', publishedTime: post.publishedAt, modifiedTime: post.publishedAt, section: post.industry, tags: [post.primaryKeyword, post.industry, blogProducts[post.product].name].map(canonicalBrandText), authors: ['AI7'], images: [{ url: image, width: 1200, height: 630, alt: title }] },
     twitter: { card: 'summary_large_image', title, description, images: [image] },
   }
 }
@@ -40,12 +41,13 @@ export default async function InsightArticle({ params }: Props) {
   const hero = getBlogHero(post.slug)
   const related = getRelatedPosts(post)
   const externalResources = vendorEyeResourcesByInsight[post.slug] ?? []
+  const kycProbeLink = insightKycProbeLinks[post.slug]
   const published = new Intl.DateTimeFormat('en', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(post.publishedAt))
   const imageUrl = `${siteUrl}${hero.src}`
   const articleSchema = {
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: canonicalBrandText(post.title), description: canonicalBrandText(post.description),
     image: [imageUrl], datePublished: post.publishedAt, dateModified: post.publishedAt,
-    author: { '@type': 'Organization', name: 'AI7Lab', url: siteUrl }, publisher: { '@type': 'Organization', name: 'AI7Lab', logo: { '@type': 'ImageObject', url: `${siteUrl}/ai7lab-logo.png` } },
+    author: { '@type': 'Organization', name: 'AI7', url: siteUrl }, publisher: { '@type': 'Organization', name: 'AI7', logo: { '@type': 'ImageObject', url: `${siteUrl}/ai7global-icon.png` } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${siteUrl}/insights/${post.slug}` }, about: [post.industry, product.name, post.primaryKeyword], inLanguage: 'en',
   }
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: post.faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }
@@ -82,6 +84,7 @@ export default async function InsightArticle({ params }: Props) {
           <section className="mt-16"><p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">The product approach</p><h2 className="mt-3 text-3xl font-semibold tracking-tight">How {formatBrand(product.name)} changes the workflow</h2><p className="mt-6 text-lg leading-8 text-muted-foreground">{formatBrand(post.approach)}</p><a href={product.href} target="_blank" rel="noreferrer" className="mt-7 inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-3 text-sm font-medium text-background transition-opacity hover:opacity-85">Explore {formatBrand(product.name)}{formatBrand(post.product === 'taed' ? ' APIs' : '')}<ArrowUpRight className="h-4 w-4" /></a></section>
           <section className="mt-16"><h2 className="text-3xl font-semibold tracking-tight">A practical four-stage workflow</h2><ol className="mt-8 border-l border-primary/25">{post.workflow.map((step, index) => <li key={step.title} className="relative pb-8 pl-8 last:pb-0"><span className="absolute -left-4 top-0 flex h-8 w-8 items-center justify-center rounded-full border border-primary/30 bg-background font-mono text-xs text-primary">0{formatBrand(index + 1)}</span><h3 className="text-lg font-semibold">{formatBrand(step.title)}</h3><p className="mt-2 leading-7 text-muted-foreground">{formatBrand(step.description)}</p></li>)}</ol></section>
           <section className="mt-16 rounded-2xl border border-border bg-card/60 p-7 sm:p-9"><h2 className="text-2xl font-semibold tracking-tight">Governance should be part of the design</h2><p className="mt-5 leading-7 text-muted-foreground">{formatBrand(post.governance)}</p><h3 className="mt-8 text-lg font-semibold">A sensible place to start</h3><p className="mt-3 leading-7 text-muted-foreground">{formatBrand(post.implementation)}</p></section>
+          {kycProbeLink && <section className="mt-16 rounded-2xl border border-primary/20 bg-blue-50/40 p-7 sm:p-9"><p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Applied verification</p><h2 className="mt-3 text-2xl font-semibold tracking-tight">{kycProbeLink.heading}</h2><p className="mt-5 leading-7 text-muted-foreground">{kycProbeLink.before}<a className="font-medium text-primary underline underline-offset-4" href={kycProbeLink.href} target="_blank" rel="noopener noreferrer">{kycProbeLink.anchor}</a>{kycProbeLink.after}</p></section>}
           <section className="mt-16"><h2 className="text-3xl font-semibold tracking-tight">What a strong implementation should improve</h2><ul className="mt-7 grid gap-4 sm:grid-cols-2">{post.outcomes.map((outcome) => <li key={outcome} className="flex gap-3 rounded-xl border border-border p-4 text-sm leading-6"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-primary" />{formatBrand(outcome)}</li>)}</ul></section>
           {externalResources.length > 0 && <section className="mt-16"><p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Related {formatBrand('vendoreye')} research</p><h2 className="mt-3 text-3xl font-semibold tracking-tight">Go deeper with direct procurement guides</h2><p className="mt-4 leading-7 text-muted-foreground">Continue with the most relevant {formatBrand('vendoreye')} articles for this workflow:</p><ul className="mt-7 divide-y divide-border border-y border-border">{externalResources.map((resource) => <li key={resource.href} className="py-5"><a href={resource.href} target="_blank" rel="noopener noreferrer" className="group flex items-start justify-between gap-5"><span><span className="block font-semibold leading-snug group-hover:text-primary">{formatBrand(resource.title)}</span><span className="mt-2 block text-sm leading-6 text-muted-foreground">{formatBrand(resource.description)}</span></span><ArrowUpRight className="mt-1 h-4 w-4 shrink-0 text-primary transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></a></li>)}</ul></section>}
           <section className="mt-16"><p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Frequently asked questions</p><h2 className="mt-3 text-3xl font-semibold tracking-tight">Questions teams ask before they begin</h2><div className="mt-7 divide-y divide-border border-y border-border">{post.faqs.map((faq) => <details key={faq.question} className="group py-5"><summary className="cursor-pointer list-none pr-8 text-lg font-medium">{formatBrand(faq.question)}</summary><p className="mt-3 max-w-2xl leading-7 text-muted-foreground">{formatBrand(faq.answer)}</p></details>)}</div></section>

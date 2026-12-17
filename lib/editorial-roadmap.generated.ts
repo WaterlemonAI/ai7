@@ -1,4 +1,4 @@
-// Generated from the approved AI7Lab editorial roadmap. Do not edit by hand.
+// Generated from the approved AI7 editorial roadmap. Do not edit by hand.
 export const editorialPillars = [
   {
     "number": 1,
@@ -855,7 +855,7 @@ export const editorialArticles = [
     "number": 100,
     "pillar": 10,
     "title": "What Production-Grade AI Actually Looks Like",
-    "brief": "A synthesis of business ownership, governed data, model choice, retrieval, tools, security, multilingual experience, evaluation, observability, human oversight, incident response, and continuous improvement; final AI7Lab maturity checklist.",
+    "brief": "A synthesis of business ownership, governed data, model choice, retrieval, tools, security, multilingual experience, evaluation, observability, human oversight, incident response, and continuous improvement; final AI7 maturity checklist.",
     "imagePrompt": "Cutaway view of a complete enterprise AI system, revealing the many coordinated layers beneath a simple user experience.",
     "slug": "what-production-grade-ai-actually-looks-like"
   },

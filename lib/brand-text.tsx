@@ -13,7 +13,7 @@ export function canonicalBrandText(value: string) {
 }
 
 /** Format visible names without changing URLs, identifiers or metadata. */
-export function formatBrand(value: ReactNode, { logo = true }: { logo?: boolean } = {}): ReactNode {
+export function formatBrand(value: ReactNode, { logo = false }: { logo?: boolean } = {}): ReactNode {
   if (typeof value !== 'string' || !/\b(?:vendoreye|taed(?:\.dev)?|rolefield(?:\.ai)?)\b/i.test(value)) return value
   return value.split(/(\b(?:vendoreye|taed(?:\.dev)?|rolefield(?:\.ai)?)\b)/gi).map((part, index) => {
     const brand = /^vendoreye$/i.test(part) ? brands.vendoreye

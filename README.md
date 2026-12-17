@@ -1,6 +1,6 @@
-# AI7Lab Website
+# AI7 Website
 
-Corporate website for AI7Lab, a research-led enterprise AI product company based in Dubai.
+Corporate website for AI7, a research-led enterprise AI product company based in Dubai.
 
 ## Products
 

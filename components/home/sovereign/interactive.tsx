@@ -88,7 +88,7 @@ export function AI7Loop() {
       <div className={s.sectionHeading}><div><span className={s.eyebrow}>02 / WHY AI7</span><h2 id="loop-heading">Seven disciplines.<br />One continuously improving AI system.</h2></div><p>AI fails to scale when its layers become separate projects. We connect them into one delivery loop.</p></div>
       <div className={s.desktopLoop}><MotionBoundary><LoopDiagram active={active} onSelect={select} /></MotionBoundary><div><StageDetail key={active} index={active} /><div className={s.stepControls}>{stages.map((stage, i) => <button key={stage.slug} onClick={() => select(i)} aria-label={`Show ${stage.title}`} aria-pressed={active === i}>{formatBrand(String(i + 1).padStart(2, '0'))}</button>)}</div></div></div>
       <div className={s.mobileLoop}>{stages.map((stage, i) => <article key={stage.slug}><StageDetail index={i} /></article>)}<div className={s.returnLine}>↳ 07 → 01 · Production evidence returns to strategy</div></div>
-      <div className={s.loopConclusion}><p>Control has to survive the entire loop.</p><a href="/contact">Talk to AI7Lab ↗</a></div>
+      <div className={s.loopConclusion}><p>Control has to survive the entire loop.</p><a href="/contact">Talk to AI7 ↗</a></div>
     </div></div>
   </section>
 }

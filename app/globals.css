@@ -6,7 +6,7 @@
 
 @theme inline {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-ibm-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 
   --color-sidebar-ring: var(--sidebar-ring);
@@ -52,36 +52,36 @@
 
 :root {
   color-scheme: light;
-  /* AI7Lab logo-sampled palette. All blue UI states derive from these four primitives. */
-  --ai7-deep: #004aad;
-  --ai7-mid: #1973bd;
-  --ai7-sky: #298cc6;
-  --ai7-cyan: #4fc9de;
+  /* AI7's blue leads the identity while neutral surfaces keep pages readable. */
+  --ai7-deep: #294f8f;
+  --ai7-mid: #426aa7;
+  --ai7-sky: #7dbce9;
+  --ai7-cyan: #b4dcf3;
   --background: #ffffff;
-  --foreground: color-mix(in srgb, var(--ai7-deep) 52%, #0c1019);
-  --card: color-mix(in srgb, var(--ai7-cyan) 6%, white);
-  --card-foreground: color-mix(in srgb, var(--ai7-deep) 52%, #0c1019);
+  --foreground: #223451;
+  --card: #ffffff;
+  --card-foreground: #223451;
   --popover: #ffffff;
-  --popover-foreground: color-mix(in srgb, var(--ai7-deep) 52%, #0c1019);
+  --popover-foreground: #223451;
   --primary: var(--ai7-deep);
   --primary-foreground: #ffffff;
-  --secondary: color-mix(in srgb, var(--ai7-cyan) 8%, white);
-  --secondary-foreground: color-mix(in srgb, var(--ai7-deep) 52%, #0c1019);
-  --muted: color-mix(in srgb, var(--ai7-cyan) 5%, white);
-  --muted-foreground: color-mix(in srgb, var(--ai7-deep) 28%, #666);
-  --accent: color-mix(in srgb, var(--ai7-cyan) 16%, white);
+  --secondary: #f7f7f5;
+  --secondary-foreground: #223451;
+  --muted: #f7f7f5;
+  --muted-foreground: #626262;
+  --accent: #f2f8fc;
   --accent-foreground: var(--ai7-deep);
   --success: #16a34a;
   --destructive: #dc2626;
-  --border: color-mix(in srgb, var(--ai7-deep) 17%, white);
-  --input: color-mix(in srgb, var(--ai7-deep) 22%, white);
+  --border: #dce5f1;
+  --input: #cbd9eb;
   --ring: var(--ai7-deep);
   --chart-1: var(--ai7-deep);
   --chart-2: var(--ai7-mid);
   --chart-3: var(--ai7-sky);
   --chart-4: var(--ai7-cyan);
   --chart-5: color-mix(in srgb, var(--ai7-cyan) 24%, white);
-  --radius: 0.125rem;
+  --radius: 1rem;
   --sidebar: color-mix(in srgb, var(--ai7-cyan) 6%, white);
   --sidebar-foreground: color-mix(in srgb, var(--ai7-deep) 52%, #0c1019);
   --sidebar-primary: var(--ai7-deep);
@@ -269,6 +269,7 @@
   justify-content: center;
   gap: 1.25rem;
   border: 1px solid var(--primary);
+  border-radius: 999px;
   background: var(--primary);
   padding: 0 1.25rem;
   color: white;
@@ -279,8 +280,8 @@
 }
 .rehaul-button:hover { transform: translateY(-2px); box-shadow: 0 16px 38px color-mix(in srgb, var(--ai7-deep) 18%, transparent); }
 .rehaul-button--quiet { border-color: var(--border); background: transparent; color: var(--foreground); }
-.rehaul-proof-card { position: relative; display: flex; min-height: 560px; flex-direction: column; overflow: hidden; border: 1px solid var(--border); background: white; }
-.rehaul-proof-card::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px; background: linear-gradient(90deg,var(--ai7-deep),var(--ai7-mid),var(--ai7-sky),var(--ai7-cyan)); }
+.rehaul-proof-card { position: relative; display: flex; min-height: 560px; flex-direction: column; overflow: hidden; border: 1px solid var(--border); border-radius: 24px; background: white; }
+.rehaul-proof-card::before { content: none; }
 .rehaul-proof-card > header { display: flex; min-height: 96px; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--border); padding: 1.75rem; }
 .rehaul-proof-card > header img { width: 132px; max-height: 32px; object-fit: contain; object-position: left center; }
 .rehaul-proof-card > header span { text-align: right; font-family: var(--font-jetbrains-mono); font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted-foreground); }
@@ -318,7 +319,7 @@
 .production-evidence__engine::after { content: ""; position: absolute; z-index: 0; inset: 5px; border-radius: 50%; background: color-mix(in srgb,white 96%,transparent); box-shadow: inset 0 0 28px color-mix(in srgb,var(--ai7-cyan) 12%,transparent); }
 .production-evidence__engine i { position: absolute; inset: -12px; border: 1px solid color-mix(in srgb,var(--ai7-sky) 42%,transparent); border-radius: 50%; animation: production-ring 3s ease-in-out infinite; }
 .production-evidence__engine i:nth-child(2) { inset: -24px; border-style: dashed; border-color: color-mix(in srgb,var(--ai7-cyan) 38%,transparent); animation-delay: -1.5s; }
-.production-evidence__engine img { position: relative; z-index: 2; width: 70px; height: 34px; object-fit: contain; }
+.production-evidence__engine img { position: relative; z-index: 2; width: 58px; height: 58px; object-fit: contain; }
 .production-evidence__flow { position: absolute; z-index: 4; left: calc(48% + 47px); right: 190px; top: 50%; height: 2px; background: linear-gradient(90deg,var(--ai7-deep),var(--ai7-mid),var(--ai7-sky),var(--ai7-cyan)); }
 .production-evidence__flow i { position: absolute; top: -3px; width: 8px; height: 8px; border-radius: 50%; background: var(--ai7-cyan); box-shadow: 0 0 14px var(--ai7-cyan); animation: production-packet 2.2s cubic-bezier(.4,0,.2,1) infinite; }
 .production-evidence__stage { position: absolute; z-index: 5; top: 72px; right: 14px; bottom: 54px; width: 176px; overflow: hidden; border: 1px solid color-mix(in srgb,var(--ai7-deep) 24%,white); background: color-mix(in srgb,white 94%,transparent); box-shadow: 0 24px 70px color-mix(in srgb,var(--ai7-deep) 12%,transparent); }
@@ -361,7 +362,7 @@
   .production-evidence__source span { font-size: 5px; }
   .production-evidence__engine { top: 157px; left: 50%; width: 70px; }
   .production-evidence__engine i { inset: -8px; }.production-evidence__engine i:nth-child(2) { inset: -16px; }
-  .production-evidence__engine img { width: 52px; height: 26px; }
+  .production-evidence__engine img { width: 44px; height: 44px; }
   .production-evidence__flow { display: none; }
   .production-evidence__stage { top: 220px; left: 14px; right: 14px; bottom: 36px; width: auto; }
   .production-evidence__sequence { padding: 20px; }
@@ -383,3 +384,14 @@
   .production-evidence__mini b { font-size: 14px !important; }
   .production-evidence__sequence em { margin-top: 2px; font-size: 4px; }
 }
+
+/* Shared AI7 treatment for retained pages and articles. */
+.site-page-header { background: radial-gradient(ellipse at 50% 22%, #f5f9fd 0%, #fff 62%); }
+.site-page-hero { background: radial-gradient(ellipse at 50% 18%, #f5f9fd 0%, #fff 65%); }
+.rehaul-page h1 em.text-primary { color: #7dbce9; background: linear-gradient(90deg,#469bd7,#86c6ed); background-clip: text; -webkit-text-fill-color: transparent; font-style: normal; }
+.rehaul-page .bg-primary.text-white { background: var(--ai7-deep); }
+.rehaul-page .bg-primary.text-white a.bg-white,
+.rehaul-page .bg-primary.text-white button.bg-white { border-radius: 999px; }
+.rehaul-page article.rounded-2xl,
+.rehaul-page article.rounded-3xl { background: #fff; }
+.rehaul-page a:focus-visible, .rehaul-page button:focus-visible { outline: 2px solid #469bd7; outline-offset: 4px; }

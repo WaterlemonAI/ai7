@@ -13,7 +13,7 @@ export function ContactForm({ initialInterest }: { initialInterest?: string }) {
     e.preventDefault()
     const data = new FormData(e.currentTarget)
     const body = `Name: ${data.get('name')}\nEmail: ${data.get('email')}\nOrganisation: ${data.get('company')}\nInterest: ${data.get('interest')}\n\n${data.get('message')}`
-    window.location.href = `mailto:contact@ai7lab.net?subject=${encodeURIComponent(`AI7Lab enquiry: ${data.get('interest')}`)}&body=${encodeURIComponent(body)}`
+    window.location.href = `mailto:contact@ai7global.com?subject=${encodeURIComponent(`AI7 enquiry: ${data.get('interest')}`)}&body=${encodeURIComponent(body)}`
     setSubmitted(true)
   }
 
@@ -54,8 +54,8 @@ export function ContactForm({ initialInterest }: { initialInterest?: string }) {
         />
       </div>
 
-      <p className="mt-4 text-sm text-muted-foreground">This opens your email app with your enquiry. Review and send it to contact@ai7lab.net.</p>
-      {submitted && <p role="status" className="mt-3 text-sm text-primary">Your email draft is ready to open. Send it from your email app to complete your enquiry. If no app opens, email contact@ai7lab.net directly.</p>}
+      <p className="mt-4 text-sm text-muted-foreground">This opens your email app with your enquiry. Review and send it to contact@ai7global.com.</p>
+      {submitted && <p role="status" className="mt-3 text-sm text-primary">Your email draft is ready to open. Send it from your email app to complete your enquiry. If no app opens, email contact@ai7global.com directly.</p>}
       <button
         type="submit"
         className="mt-6 w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-2.5 sm:px-6 sm:py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 min-h-[44px] sm:min-h-auto"

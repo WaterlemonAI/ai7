@@ -6,7 +6,7 @@ import { Check, Copy, Mail, MessageCircle, Share2 } from 'lucide-react'
 export function ShareLinks({ url, title }: { url: string; title: string }) {
   const [copied, setCopied] = useState(false)
   const encodedUrl = encodeURIComponent(url)
-  const encodedText = encodeURIComponent(`${title} — AI7Lab`)
+  const encodedText = encodeURIComponent(`${title} — AI7`)
 
   async function copyLink() {
     await navigator.clipboard.writeText(url)

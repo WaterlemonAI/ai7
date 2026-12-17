@@ -7,9 +7,9 @@ import { team } from '@/lib/site'
 export const metadata: Metadata = pageMetadata({
   title: 'Company | Products Built on Agentic AI',
   description:
-    'Meet AI7Lab, the Dubai-based team building agentic AI products and helping leading organisations solve complex operational problems.',
+    'Meet AI7, the Dubai-based team building agentic AI products and helping leading organisations solve complex operational problems.',
   path: '/vision',
-  keywords: ['AI product company Dubai', 'agentic AI company UAE', 'AI7Lab company', 'enterprise AI Dubai'],
+  keywords: ['AI product company Dubai', 'agentic AI company UAE', 'AI7 company', 'enterprise AI Dubai'],
 })
 
 const operatingModel = [
@@ -37,7 +37,7 @@ export default function VisionPage() {
             <em className="font-medium text-primary">operation needs.</em>
           </>
         }
-        description="AI7Lab is a Dubai-based product company building on agentic AI. We create products, work with leading organisations on hard operational problems, and keep looking for the next solution that can add value to the ecosystem."
+        description="AI7 is a Dubai-based product company building on agentic AI. We create products, work with leading organisations on hard operational problems, and keep looking for the next solution that can add value to the ecosystem."
       />
 
       <section className="mx-auto max-w-7xl px-5 pb-28 sm:px-6">
@@ -103,7 +103,7 @@ export default function VisionPage() {
             <span>Research to production</span>
           </div>
 
-          <div className="mt-12 grid border-l border-t border-border sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid border-l border-t border-border sm:grid-cols-2">
             {team.map((member, index) => (
               <article
                 key={member.name}

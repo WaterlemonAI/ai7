@@ -17,19 +17,19 @@ export async function generateMetadata({ params }: JobPageProps): Promise<Metada
   const job = getJob(slug)
   if (!job) return {}
   const path = `/careers/${job.slug}`
-  const socialImage = { url: '/opengraph-image', width: 1200, height: 630, alt: 'AI7Lab careers in the UAE' }
+  const socialImage = { url: '/opengraph-image', width: 1200, height: 630, alt: 'AI7 careers in the UAE' }
   return {
     title: `${job.title} | Careers`,
     description: `${job.summary} UAE role with AED ${job.salaryMin.toLocaleString()}–${job.salaryMax.toLocaleString()} monthly salary.`,
     alternates: { canonical: path },
     openGraph: {
-      title: `${job.title} — AI7Lab`,
+      title: `${job.title} — AI7`,
       description: job.summary,
       url: path,
       type: 'website',
       images: [socialImage],
     },
-    twitter: { card: 'summary_large_image', title: `${job.title} — AI7Lab`, description: job.summary, images: ['/opengraph-image'] },
+    twitter: { card: 'summary_large_image', title: `${job.title} — AI7`, description: job.summary, images: ['/opengraph-image'] },
     keywords: [job.title, `${job.product} careers`, 'AI jobs UAE', 'technology jobs Dubai'],
   }
 }
@@ -49,9 +49,9 @@ export default async function JobPage({ params }: JobPageProps) {
     employmentType: 'FULL_TIME',
     hiringOrganization: {
       '@type': 'Organization',
-      name: 'AI7Lab',
+      name: 'AI7',
       sameAs: siteUrl,
-      logo: `${siteUrl}/ai7lab-logo.png`,
+      logo: `${siteUrl}/ai7global-icon.png`,
     },
     jobLocation: {
       '@type': 'Place',
@@ -120,8 +120,8 @@ export default async function JobPage({ params }: JobPageProps) {
               </ul>
             </section>
             <section>
-              <h2 className="text-2xl font-semibold tracking-tight">About AI7Lab</h2>
-              <p className="mt-5 leading-relaxed text-muted-foreground">AI7Lab is a small core team in Dubai connecting AI research, engineering, and specialist delivery partners. We help enterprises and governments design, build, and operate customer-controlled AI environments, alongside our applied AI products.</p>
+              <h2 className="text-2xl font-semibold tracking-tight">About AI7</h2>
+              <p className="mt-5 leading-relaxed text-muted-foreground">AI7 is a small core team in Dubai connecting AI research, engineering, and specialist delivery partners. We help enterprises and governments design, build, and operate customer-controlled AI environments, alongside our applied AI products.</p>
             </section>
           </div>
 
@@ -129,7 +129,7 @@ export default async function JobPage({ params }: JobPageProps) {
             <div className="rounded-2xl border border-border bg-card p-6">
               <h2 className="text-lg font-semibold">Interested?</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Send your CV or LinkedIn profile and tell us why this role fits.</p>
-              <a href={`mailto:contact@ai7lab.net?subject=${encodeURIComponent(`Application: ${job.title}`)}`} className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-medium text-primary-foreground">
+              <a href={`mailto:contact@ai7global.com?subject=${encodeURIComponent(`Application: ${job.title}`)}`} className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-medium text-primary-foreground">
                 Apply by email <ArrowUpRight className="h-4 w-4" />
               </a>
               <div className="mt-8 border-t border-border pt-6">

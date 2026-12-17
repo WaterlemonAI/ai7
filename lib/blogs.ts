@@ -68,7 +68,7 @@ export const blogHeroImages: Record<string, { src: string; alt: string }> = {
 }
 
 export function getBlogHero(slug: string) {
-  return blogHeroImages[slug] ?? { src: `/insights/${slug}/opengraph-image`, alt: 'AI7Lab enterprise AI insight' }
+  return blogHeroImages[slug] ?? { src: `/insights/${slug}/opengraph-image`, alt: 'AI7 enterprise AI insight' }
 }
 
 const publishedAt = '2026-08-18'

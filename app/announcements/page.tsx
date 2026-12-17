@@ -9,9 +9,9 @@ import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Announcements',
-  description: 'Product releases, AI research updates, leadership news, and company announcements from AI7Lab.',
+  description: 'Product releases, AI research updates, leadership news, and company announcements from AI7.',
   path: '/announcements',
-  keywords: ['AI7Lab announcements', 'enterprise AI product releases', 'AI research news Dubai'],
+  keywords: ['AI7 announcements', 'enterprise AI product releases', 'AI research news Dubai'],
 })
 
 export default function AnnouncementsPage() {
@@ -20,7 +20,7 @@ export default function AnnouncementsPage() {
       <PageHeader
         eyebrow="Announcements"
         title="Progress from research to production."
-        description="Follow AI7Lab’s product releases, research milestones, partnerships, and team updates as we build the capabilities behind customer-controlled AI."
+        description="Follow AI7’s product releases, research milestones, partnerships, and team updates as we build the capabilities behind customer-controlled AI."
       />
       <section>
         <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">

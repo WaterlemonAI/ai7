@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo"
 export const metadata: Metadata = pageMetadata({
   title: "Platform",
   description:
-    "Explore how AI7Lab assembles customer-controlled AI environments across infrastructure, data, models, applications, governance, and operations.",
+    "Explore how AI7 assembles customer-controlled AI environments across infrastructure, data, models, applications, governance, and operations.",
   path: "/platform",
   keywords: ['enterprise AI platform', 'multimodal AI platform', 'AI governance infrastructure', 'AI APIs UAE'],
 })
@@ -53,6 +53,7 @@ export default function PlatformPage() {
               </Reveal>
             ))}
           </div>
+          <p className="mt-8 max-w-3xl text-sm leading-7 text-muted-foreground">At the applications layer, kycProbe connects signals to <a href="https://kycprobe.com/workflows/" target="_blank" rel="noopener noreferrer" className="font-medium text-primary underline underline-offset-4">decision workflows and review controls</a>, so exceptions reach a person with the supporting evidence.</p>
         </div>
       </section>
 

@@ -31,7 +31,7 @@ export function Orbit() {
       <div className="relative z-10 flex h-24 w-24 items-center justify-center rounded-full border border-primary/40 bg-card/80 backdrop-blur-md sm:h-28 sm:w-28">
         <div className="absolute inset-0 animate-ping rounded-full border border-primary/30" style={{ animationDuration: '3s' }} />
         <span className="bg-gradient-to-r from-primary via-chart-3 to-accent bg-clip-text text-lg font-semibold text-transparent">
-          AI7Lab
+          AI7
         </span>
       </div>
 
