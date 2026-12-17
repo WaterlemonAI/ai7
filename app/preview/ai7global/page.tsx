@@ -92,7 +92,7 @@ export default function AI7Home() {
                 <div className="ag-metric-proof ag-kyc-proof"><strong>100K</strong><span>checks monthly<br />on KYCProbe</span><ArrowUpRight size={21} aria-hidden="true" /></div>
                 <p className="ag-card-proof"><CheckCircle2 size={17} aria-hidden="true" /> In production within Vendoreye’s supplier verification journey.</p>
                 <div className="ag-card-links">
-                  <a className="ag-card-main-link" href="https://kycprobe.com/signals/" target="_blank" rel="noopener noreferrer">Explore alternate individual and business data <ArrowUpRight size={17} aria-hidden="true" /></a>
+                  <a className="ag-card-main-link" href="https://kycprobe.com/signals/" target="_blank" rel="noopener noreferrer">alternate individual and business data <ArrowUpRight size={17} aria-hidden="true" /></a>
                   <a href="/contact/product">Speak to product team <ArrowUpRight size={15} aria-hidden="true" /></a>
                 </div>
               </article>

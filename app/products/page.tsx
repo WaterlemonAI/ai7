@@ -41,7 +41,7 @@ export default function ProductsPage() {
         <article className="grid min-h-56 gap-8 rounded-3xl border border-border bg-card p-8 md:col-span-2 md:grid-cols-[190px_1fr_280px] md:items-center">
           <div><span className="font-mono text-[9px] uppercase text-muted-foreground">03 / Data and workflows</span><Image src="/brands/kycprobe-logo-2026-dark.png" alt="kycProbe" width={2076} height={757} className="mt-5 h-16 w-44 object-cover object-[44%_48%]" /></div>
           <div><h2 className="font-serif text-3xl font-medium tracking-[-.04em]">Individual and business signals for governed decisions.</h2><p className="mt-4 text-sm leading-6 text-muted-foreground">kycProbe connects alternate data, verification checks and reviewer workflows for regulated teams and their technology partners.</p></div>
-          <div className="flex flex-col gap-3 text-sm"><Link href="/products/kycprobe" className="font-semibold text-primary">Explore the AI7 overview ↗</Link><a href="https://kycprobe.com/signals/" target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-4">kycProbe data and workflow platform ↗</a></div>
+          <div className="flex flex-col gap-3 text-sm"><Link href="/products/kycprobe" className="font-semibold text-primary">Explore the AI7 overview ↗</Link><a href="https://kycprobe.com/signals/" target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-4">kycProbe data and workflow platform</a></div>
         </article>
 
         <Link href="/technology/taed" className="grid min-h-56 gap-8 rounded-3xl border border-border p-8 no-underline md:col-span-2 md:grid-cols-[170px_1fr_280px] md:items-center">
