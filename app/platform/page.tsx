@@ -53,6 +53,7 @@ export default function PlatformPage() {
               </Reveal>
             ))}
           </div>
+          <p className="mt-8 max-w-3xl text-sm leading-7 text-muted-foreground">At the applications layer, kycProbe connects signals to <a href="https://kycprobe.com/workflows/" target="_blank" rel="noopener noreferrer" className="font-medium text-primary underline underline-offset-4">decision workflows and review controls</a>, so exceptions reach a person with the supporting evidence.</p>
         </div>
       </section>
 

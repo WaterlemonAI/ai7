@@ -5,16 +5,16 @@ import { PageHero } from '@/components/rehaul/page-hero'
 import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Agentic AI Products',
-  description: 'Explore Vendoreye supplier intelligence and RoleField customer operations AI, with Taed visual and document intelligence from the AI7 technology lab.',
+  title: 'AI7 Products',
+  description: 'Explore kycProbe alternate data and compliance workflows, Vendoreye procurement SaaS, RoleField customer operations AI, and taed.dev document intelligence.',
   path: '/products',
-  keywords: ['agentic AI products', 'Vendoreye', 'RoleField', 'supplier intelligence', 'customer operations AI'],
+  keywords: ['AI7 products', 'kycProbe', 'Vendoreye', 'RoleField', 'alternate data', 'compliance workflows'],
 })
 
 export default function ProductsPage() {
   return (
     <div className="rehaul-page">
-      <PageHero eyebrow="Portfolio" title={<>Products built around <em className="font-medium text-primary">valuable work.</em></>} description="Focused AI products for supplier intelligence and end-to-end customer operations, supported by tools born inside the lab." />
+      <PageHero eyebrow="Portfolio" title={<>Products built around <em className="font-medium text-primary">valuable work.</em></>} description="Distinct products for verification, procurement and customer operations, with document intelligence available through kycProbe." />
       <section className="mx-auto grid max-w-7xl gap-5 px-5 pb-28 sm:px-6 lg:grid-cols-2">
         <Link href="/products/vendoreye" className="flex min-h-[610px] flex-col rounded-3xl border border-border bg-card p-9 no-underline transition-transform hover:-translate-y-1">
           <span className="font-mono text-[10px] uppercase tracking-[.12em]">01 / Product</span>
@@ -37,6 +37,12 @@ export default function ProductsPage() {
           </div>
           <b className="mt-7 text-sm">Explore RoleField ↗</b>
         </Link>
+
+        <article className="grid min-h-56 gap-8 rounded-3xl border border-border bg-card p-8 md:col-span-2 md:grid-cols-[190px_1fr_280px] md:items-center">
+          <div><span className="font-mono text-[9px] uppercase text-muted-foreground">03 / Data and workflows</span><Image src="/brands/kycprobe-logo-2026-dark.png" alt="kycProbe" width={2076} height={757} className="mt-5 h-16 w-44 object-cover object-[44%_48%]" /></div>
+          <div><h2 className="font-serif text-3xl font-medium tracking-[-.04em]">Individual and business signals for governed decisions.</h2><p className="mt-4 text-sm leading-6 text-muted-foreground">kycProbe connects alternate data, verification checks and reviewer workflows for regulated teams and their technology partners.</p></div>
+          <div className="flex flex-col gap-3 text-sm"><Link href="/products/kycprobe" className="font-semibold text-primary">Explore the AI7 overview ↗</Link><a href="https://kycprobe.com/signals/" target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-4">kycProbe data and workflow platform ↗</a></div>
+        </article>
 
         <Link href="/technology/taed" className="grid min-h-56 gap-8 rounded-3xl border border-border p-8 no-underline md:col-span-2 md:grid-cols-[170px_1fr_280px] md:items-center">
           <div><span className="font-mono text-[9px] uppercase text-muted-foreground">Built by the lab / Tool</span><Image src="/logo-taed.png" alt="Taed" width={100} height={36} className="mt-7 h-8 w-auto object-contain" /></div>

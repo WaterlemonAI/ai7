@@ -5,7 +5,7 @@ import { editorialArticles, getPillarImage } from '@/lib/editorial'
 import { aiLibraryArticles } from '@/lib/ai-library'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ['', '/ai7', '/vision', '/products', '/products/vendoreye', '/products/rolefield', '/enterprise-ai', '/partners', '/partners/builders', '/partners/enterprises', '/partners/technology-providers', '/platform', '/technology', '/technology/taed', '/insights', '/announcements', '/careers', '/contact', '/contact/product', '/contact/partner', '/contact/enterprise']
+  const routes = ['', '/ai7', '/vision', '/products', '/products/kycprobe', '/products/vendoreye', '/products/rolefield', '/enterprise-ai', '/partners', '/partners/builders', '/partners/enterprises', '/partners/technology-providers', '/platform', '/technology', '/technology/taed', '/insights', '/announcements', '/careers', '/contact', '/contact/product', '/contact/partner', '/contact/enterprise']
   const siteUpdatedAt = new Date('2026-10-13')
   return [
     ...routes.map((route) => ({ url: `${siteUrl}${route}`, lastModified: route.startsWith('/contact/') ? new Date('2026-12-04') : siteUpdatedAt, changeFrequency: route === '/announcements' || route === '/insights' ? 'weekly' as const : 'monthly' as const, priority: route === '' ? 1 : 0.8, ...(route === '' ? { images: [`${siteUrl}/opengraph-image`] } : {}) })),

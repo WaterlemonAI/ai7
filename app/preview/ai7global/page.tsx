@@ -88,11 +88,11 @@ export default function AI7Home() {
                 <div className="ag-card-top"><span>01 / VERIFICATION INFRASTRUCTURE</span><span className="ag-type">API PLATFORM</span></div>
                 <div className="ag-card-logo"><span className="ag-kyc-brand"><Image src="/brands/kycprobe-logo-2026-dark.png" alt="KYCProbe" width={2076} height={757} className="ag-logo ag-logo-kyc" /></span></div>
                 <h3 id="kyc-title">Verification built into your product.</h3>
-                <p className="ag-card-lead">KYCProbe is an API platform for onboarding, identity and business checks, financial crime screening, document intelligence and ongoing monitoring. Trust providers and regulated teams can compose the checks their own journeys require.</p>
+                <p className="ag-card-lead">kycProbe brings individual and business signals into compliance workflows. Teams can combine identity, company, document, screening and monitoring data, then route exceptions to review.</p>
                 <div className="ag-metric-proof ag-kyc-proof"><strong>100K</strong><span>checks monthly<br />on KYCProbe</span><ArrowUpRight size={21} aria-hidden="true" /></div>
                 <p className="ag-card-proof"><CheckCircle2 size={17} aria-hidden="true" /> In production within Vendoreye’s supplier verification journey.</p>
                 <div className="ag-card-links">
-                  <a className="ag-card-main-link" href="https://kycprobe.com" target="_blank" rel="noopener noreferrer">Explore KYCProbe <ArrowUpRight size={17} aria-hidden="true" /></a>
+                  <a className="ag-card-main-link" href="https://kycprobe.com/signals/" target="_blank" rel="noopener noreferrer">Explore alternate individual and business data <ArrowUpRight size={17} aria-hidden="true" /></a>
                   <a href="/contact/product">Speak to product team <ArrowUpRight size={15} aria-hidden="true" /></a>
                 </div>
               </article>
